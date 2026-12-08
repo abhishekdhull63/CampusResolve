@@ -22,6 +22,8 @@ python -m streamlit run streamlit_app.py --server.address 127.0.0.1
 
 Open [the local app](http://127.0.0.1:8501) and follow the [demo script](docs/DEMO_SCRIPT.md). Both fitted pipelines, the frozen CSVs and evaluation files are already included. `python generate_dataset.py` rebuilds the CSVs from the source records if needed. `python train.py` rebuilds both fitted pipelines and evaluation outputs. Load Joblib files only from a trusted checkout or rebuild them locally.
 
+The tests compare regenerated predictions and metrics with the shipped artifacts. Joblib files may differ in serialized bytes across training processes even when the fitted values and predictions are identical.
+
 ## How it works
 
 ```mermaid

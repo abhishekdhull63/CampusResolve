@@ -69,11 +69,13 @@ def test_retrain_reload_and_recompute_artifacts(tmp_path):
     train_rows = ticket[ticket.id.map(assignment.split).eq("train")]
     for name, result in metadata["models"].items():
         fitted = joblib.load(tmp_path / "models" / f"{name}.joblib")
+        shipped_model = joblib.load(ROOT / "models" / f"{name}.joblib")
         vectorizer = fitted.named_steps["tfidf"]
         vocabulary = vectorizer.vocabulary_
         analyzer = vectorizer.build_analyzer()
         observed = {token for text in train_rows.text for token in analyzer(text)}
         assert vocabulary.keys() <= observed
+        np.testing.assert_allclose(fitted.predict_proba(test.text), shipped_model.predict_proba(test.text), atol=1e-8)
         predictions = fitted.predict(test.text)
         rows = exported[(exported.source == "test") & (exported.model == name)]
         assert rows.predicted.tolist() == predictions.tolist()
