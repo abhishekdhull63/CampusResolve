@@ -1,0 +1,25 @@
+id,kind,expected,text
+development-01,ambiguous,Manual Review,My status changed and nobody said what to do next.
+development-02,ambiguous,Manual Review,Both the internal marks and the hostel dinner are wrong and I need help with both.
+development-03,ambiguous,Manual Review,Payment shows a warning. Can you sort this out?
+development-04,ambiguous,Manual Review,"I need a form for a change, but I don't know what it's called."
+development-05,ambiguous,Manual Review,Can't do the thing from yesterday. Same issue as my friend.
+development-06,ambiguous,Manual Review,The dorm mirror shattered and my account password stopped working this morning.
+development-07,ambiguous,Manual Review,My information is missing after they moved things to the new system.
+development-08,ambiguous,Manual Review,I need a correction for my class. It just says pending.
+development-09,ambiguous,Manual Review,The exam time is wrong and I also need a tuition refund.
+development-10,ambiguous,Manual Review,Why isn't my request showing?
+development-11,ambiguous,Manual Review,Please help urgently with my student stuff before Monday.
+development-12,ambiguous,Manual Review,The fee balance and my quiz total both look off. Please fix both.
+development-13,irrelevant,Manual Review,Why does sourdough need to rest overnight?
+development-14,irrelevant,Manual Review,Plan a road trip through Ladakh for two people.
+development-15,irrelevant,Manual Review,Explain how to prune a guava sapling without hurting it.
+development-16,irrelevant,Manual Review,The municipal streetlight opposite my aunt's house is out.
+development-17,irrelevant,Manual Review,Recommend a birthday gift for someone who likes cricket.
+development-18,irrelevant,Manual Review,Do blue whales ever eat squid?
+development-19,irrelevant,Manual Review,qzzx ytrpk mwoqf dnaap
+development-20,irrelevant,Manual Review,Which oil do I need for a Hyundai i20 service?
+development-21,irrelevant,Manual Review,Write a birthday limerick about a cat called Toast.
+development-22,irrelevant,Manual Review,Our village bakery charges extra for delivery to the railway station.
+development-23,irrelevant,Manual Review,The stock market index rose after the announcement.
+development-24,irrelevant,Manual Review,make a recipe for coconut laddoos without condensed milk

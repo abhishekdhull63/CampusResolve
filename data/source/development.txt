@@ -1,0 +1,24 @@
+ambiguous | My status changed and nobody said what to do next.
+ambiguous | Both the internal marks and the hostel dinner are wrong and I need help with both.
+ambiguous | Payment shows a warning. Can you sort this out?
+ambiguous | I need a form for a change, but I don't know what it's called.
+ambiguous | Can't do the thing from yesterday. Same issue as my friend.
+ambiguous | The dorm mirror shattered and my account password stopped working this morning.
+ambiguous | My information is missing after they moved things to the new system.
+ambiguous | I need a correction for my class. It just says pending.
+ambiguous | The exam time is wrong and I also need a tuition refund.
+ambiguous | Why isn't my request showing?
+ambiguous | Please help urgently with my student stuff before Monday.
+ambiguous | The fee balance and my quiz total both look off. Please fix both.
+irrelevant | Why does sourdough need to rest overnight?
+irrelevant | Plan a road trip through Ladakh for two people.
+irrelevant | Explain how to prune a guava sapling without hurting it.
+irrelevant | The municipal streetlight opposite my aunt's house is out.
+irrelevant | Recommend a birthday gift for someone who likes cricket.
+irrelevant | Do blue whales ever eat squid?
+irrelevant | qzzx ytrpk mwoqf dnaap
+irrelevant | Which oil do I need for a Hyundai i20 service?
+irrelevant | Write a birthday limerick about a cat called Toast.
+irrelevant | Our village bakery charges extra for delivery to the railway station.
+irrelevant | The stock market index rose after the announcement.
+irrelevant | make a recipe for coconut laddoos without condensed milk

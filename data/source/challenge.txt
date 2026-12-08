@@ -1,0 +1,44 @@
+Academics | The internship letter is already signed. I'm asking how the faculty converts the fieldwork into credits this semester.
+Academics | I could log in fine. The lecturer awarded zero because the rubric assumes an individual demo but we were told to present in pairs.
+Academics | The UPI payment for the repeat paper went through, but my two papers are set for the same morning.
+Academics | clas test was skipped when i had dengue, any retest for my section?
+Academics | My term record calls the subject an audit even though the instructor assessed it for four credits.
+Hostel | Please send somebody to remove the waste behind the hostel access point. The internet works fine.
+Hostel | Account and mess payment have settled. I still cannot get a meal after six because my laboratory finishes late.
+Hostel | Our room has condesation inside the pane; the sill is soaking the end of the mattress.
+Hostel | They moved the tool cabinet in front of our dorm emergency stairs.
+Hostel | My classes are fine but there is nowhere in the residence to hang wet uniforms since the pulley broke.
+Technical Support | The bursar fixed the balance, but the fees page throws a network error before displaying it.
+Technical Support | The signal is good from the residence courtyard but my laptop gets no lease from campus Wi-Fi.
+Technical Support | My grade is correct. Pressing export on the marks site produces a zero-length file.
+Technical Support | The reading list won't load on the course site; every link stops at the spinning login circle.
+Technical Support | The reception kiosk's badge reader gives USB device not recognised after boot.
+Administration | The download is working. I need a sealed copy of my admission letter for a consulate appointment.
+Administration | The payment app shows settled and I have the bank reference, but the term bill was not credited.
+Administration | I know my exam marks are right. The employer needs them in an attested envelope.
+Administration | The warden has confirmed that I've checked out and handed in my key. Please release the caution deposit.
+Administration | Can the registrar confirm the document needed to amend my date of birth on the degree?
+ambiguous | The grades screen is wrong. It used to be fine, so who fixes it?
+ambiguous | My room allocation status is pending and something about my receipt is also pending.
+ambiguous | No reply yet. Someone said I should open a request here.
+ambiguous | The lab thing is missing, can you add it back please?
+ambiguous | Can the lecturer correct the absent mark and can someone repair the water cooler by our beds?
+ambiguous | My hostel gateway request is stuck.
+ambiguous | It asks for a code and rejects mine.
+ambiguous | I need my student number for tomorrow but I might already have it somewhere.
+ambiguous | Can you check the screen and the mark?
+ambiguous | Our lecture timetable is in the wrong room and the dining hall has run out of dinner.
+ambiguous | It was paid last Tuesday and now it is flashing red.
+ambiguous | My official name is wrong and the single sign-on keeps losing my session. Both must be fixed.
+irrelevant | My apartment downstairs has a leaking water pipe, please contact the landlord.
+irrelevant | What's the plot of the latest detective film?
+irrelevant | The railway booking website crashed when I tried to reserve a seat to Pune.
+irrelevant | Give me a three day itinerary for Jaipur with my grandparents.
+irrelevant | My neighbour hasn't paid for three cake orders from my shop.
+irrelevant | blorft thraxil qwemp zzdah omvrek
+irrelevant | Can you explain why the moon looks bigger near the horizon?
+irrelevant | Our municipal office printed my driving licence with the wrong address.
+irrelevant | How much turmeric should I add to aloo gobi?
+irrelevant | My home router keeps restarting even though the internet provider checked the line.
+irrelevant | When does the cricket World Cup broadcast start?
+irrelevant | Need the lyrics to the opening song from a cartoon I watched.

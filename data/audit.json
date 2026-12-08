@@ -1,0 +1,14 @@
+{
+  "tickets": 800,
+  "families": 200,
+  "exact_duplicates": 0,
+  "cross_family_near_duplicates": 0,
+  "character_tfidf_cosine_limit": 0.72,
+  "highest_cross_family_similarity": 0.4846,
+  "natural_department_term_counts": {
+    "Academics": 0,
+    "Administration": 0,
+    "Hostel": 6,
+    "Technical Support": 4
+  }
+}

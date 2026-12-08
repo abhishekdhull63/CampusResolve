@@ -1,0 +1,801 @@
+id,family,label,text
+academics-01-1,academics-01,Academics,Lecture attendance dropped after the professor marked our lab batch absent
+academics-01-2,academics-01,Academics,I was in the discrete maths class but the roll call shows a zero
+academics-01-3,academics-01,Academics,can someone correct monday's class attandance? I answered during the lecture
+academics-01-4,academics-01,Academics,The faculty took names on paper during the network outage and those absences are still on my record.
+academics-02-1,academics-02,Academics,An attendance shortage is stopping me from sitting the midterm
+academics-02-2,academics-02,Academics,My percentage is 73 after the fever. Is condonation possible for this semester?
+academics-02-3,academics-02,Academics,Who reviews attendance appeals before the exam eligibility list closes?
+academics-02-4,academics-02,Academics,I have medical slips covering the lectures I missed and need to know if I can take finals.
+academics-03-1,academics-03,Academics,My optional economics lecture overlaps a compulsory tutorial
+academics-03-2,academics-03,Academics,Two timetable slots for my batch are both Wednesday at ten
+academics-03-3,academics-03,Academics,"They rescheduled the statistics class on top of workshop, which one can I move?"
+academics-03-4,academics-03,Academics,Our elective group cannot reach the second campus building before the overlapping session starts.
+academics-04-1,academics-04,Academics,Can I swap my open elective after attending the first week?
+academics-04-2,academics-04,Academics,"picked astronomy accidentally during add drop, can I move to design history"
+academics-04-3,academics-04,Academics,I need approval to replace the business minor paper with another subject
+academics-04-4,academics-04,Academics,The department said seats freed up and I want to switch interdisciplinary options.
+academics-05-1,academics-05,Academics,I passed programming but the course prerequisite still prevents the advanced module
+academics-05-2,academics-05,Academics,Do I need calculus II before taking the optimisation elective?
+academics-05-3,academics-05,Academics,"My minor credits were approved as equivalent, but I was denied permission to enroll in the next paper"
+academics-05-4,academics-05,Academics,Can faculty waive a prerequisite if I completed the material during exchange?
+academics-06-1,academics-06,Academics,Can someone put me on the waiting list for the full microcontrollers section
+academics-06-2,academics-06,Academics,Every tutorial group is at capacity and this is my final term
+academics-06-3,academics-06,Academics,I missed course registration and need an extra seat in Probability
+academics-06-4,academics-06,Academics,The only open slot is for another branch. Please tell me if an override is possible.
+academics-07-1,academics-07,Academics,The rubric mentions a viva. Do we present separately or as a team?
+academics-07-2,academics-07,Academics,Our presentation mark seems to include questions that were not in the marking scheme
+academics-07-3,academics-07,Academics,Could we get the grading criteria for the capstone demo before this Friday?
+academics-07-4,academics-07,Academics,Is technical documentation scored as part of the practical or the written component?
+academics-08-1,academics-08,Academics,My internal assignment marks show 6 when the signed sheet says 16
+academics-08-2,academics-08,Academics,I got my quiz back but the gradebook treats it as unsubmitted
+academics-08-3,academics-08,Academics,mam gave 18 out of 20 in class and the assessment entry only says 8
+academics-08-4,academics-08,Academics,Our workshop instructor sent the marks late and I think my lab total is incomplete.
+academics-09-1,academics-09,Academics,Is there a process to have the end semester answer script checked again?
+academics-09-2,academics-09,Academics,I paid for scrutiny but the exam cell still has not given me a copy of my paper
+academics-09-3,academics-09,Academics,The evaluator skipped the second answer booklet; I want to request revaluation
+academics-09-4,academics-09,Academics,Can I view where marks were taken off on the final maths paper?
+academics-10-1,academics-10,Academics,A family emergency meant I missed my scheduled theory paper
+academics-10-2,academics-10,Academics,missed midsem because my bus was stuck do they hold a makeup
+academics-10-3,academics-10,Academics,I was hospitalised during the networks exam and need a supplementary sitting
+academics-10-4,academics-10,Academics,My medical application was accepted. When will the replacement assessment happen?
+academics-11-1,academics-11,Academics,The hall ticket lists Civil Drawing but my registered paper is Engineering Graphics
+academics-11-2,academics-11,Academics,My exam admit card has the wrong course code against the afternoon slot
+academics-11-3,academics-11,Academics,The seat assignment names another batch for the same practical
+academics-11-4,academics-11,Academics,One paper is missing from the timetable printed on my exam pass.
+academics-12-1,academics-12,Academics,My two backlog exams have been allocated to the same slot
+academics-12-2,academics-12,Academics,Both Saturday papers start at nine; one is for my minor
+academics-12-3,academics-12,Academics,can the exam desk resolve my repeat paper clash
+academics-12-4,academics-12,Academics,A supplementary timetable update moved Operating Systems to the time of my current-semester final.
+academics-13-1,academics-13,Academics,Which chapters are excluded from the internal test?
+academics-13-2,academics-13,Academics,The tutorial covered chapters 5 to 7 but the uploaded exam outline ends at chapter 4
+academics-13-3,academics-13,Academics,our syllabus has two versions and no one knows which units are assessed
+academics-13-4,academics-13,Academics,Is the revised topic list applicable to the batch that started last July?
+academics-14-1,academics-14,Academics,My project guide left the institute before approving the proposal
+academics-14-2,academics-14,Academics,How are final-year project supervisors assigned if every preferred mentor is full?
+academics-14-3,academics-14,Academics,Could we change our capstone mentor after the topic pivot?
+academics-14-4,academics-14,Academics,The replacement faculty member hasn't been added to our project group and we need feedback.
+academics-15-1,academics-15,Academics,My lab experiment failed because the bench power supply wasn't available; can I repeat it for credit?
+academics-15-2,academics-15,Academics,Will we get another lab slot for the practical cancelled by the instructor?
+academics-15-3,academics-15,Academics,Our section missed the titration assessment when the lab closed
+academics-15-4,academics-15,Academics,I need to book a faculty supervised repeat of the circuits exercise.
+academics-16-1,academics-16,Academics,Do certificate courses count toward the open elective credit requirement?
+academics-16-2,academics-16,Academics,one credit short after they transferred my elective from last term
+academics-16-3,academics-16,Academics,My completed MOOC is approved but has not been counted in the degree audit
+academics-16-4,academics-16,Academics,How many extra credits do I need to complete the honours track?
+academics-17-1,academics-17,Academics,How do I register for a paper I failed without taking the regular lectures again?
+academics-17-2,academics-17,Academics,I passed lab but failed theory. Do I have to repeat the whole subject?
+academics-17-3,academics-17,Academics,backlog option only appears next year and I need to graduate in May
+academics-17-4,academics-17,Academics,Can I clear the old curriculum module through an equivalent subject?
+academics-18-1,academics-18,Academics,Please confirm if the college accepts a peer-reviewed paper in place of a project report
+academics-18-2,academics-18,Academics,Our team wants to change the thesis submission from prototype to research track
+academics-18-3,academics-18,Academics,Is an industry co-supervisor permitted for the capstone assessment?
+academics-18-4,academics-18,Academics,The project viva panel asked for a signed ethics note and I need the academic format.
+academics-19-1,academics-19,Academics,I was admitted to a different branch and need my foundation subjects mapped
+academics-19-2,academics-19,Academics,What counts from my previous diploma after lateral entry?
+academics-19-3,academics-19,Academics,I moved programmes but the credit audit still includes my old branch requirements
+academics-19-4,academics-19,Academics,Our course codes changed this year and my previous attempt isn't being treated as equivalent.
+academics-20-1,academics-20,Academics,May I join a remedial calculus group that meets after four?
+academics-20-2,academics-20,Academics,I need help understanding eigenvalues before the retest
+academics-20-3,academics-20,Academics,Are tutorial support sessions available for the repeat strength of materials paper?
+academics-20-4,academics-20,Academics,Please share the schedule for extra academic help for students struggling in basic coding.
+academics-21-1,academics-21,Academics,Our classroom was reassigned and the faculty timetable still has the old room
+academics-21-2,academics-21,Academics,Which studio is actually teaching section B today?
+academics-21-3,academics-21,Academics,I missed the lecture because the make-up location was never announced
+academics-21-4,academics-21,Academics,Is the Tuesday drawing workshop in room 210 or the seminar block?
+academics-22-1,academics-22,Academics,The lecturer has not posted this week's reading list
+academics-22-2,academics-22,Academics,Where can we find the notes from the quantum materials guest lecture?
+academics-22-3,academics-22,Academics,Need the practice sheets the instructor mentioned for next tutorial
+academics-22-4,academics-22,Academics,Could faculty provide a text version of the course notes for my screen reader?
+academics-23-1,academics-23,Academics,The professor recorded me under the wrong project team
+academics-23-2,academics-23,Academics,Our teammate withdrew and we need to form a group with three members
+academics-23-3,academics-23,Academics,Can I choose another design team now that topics have been assigned?
+academics-23-4,academics-23,Academics,The team list put me in a branch I don't study and my partner is not listed.
+academics-24-1,academics-24,Academics,We need an extension on our seminar paper because campus travel was suspended
+academics-24-2,academics-24,Academics,Can I submit the lab record after the deadline with faculty permission?
+academics-24-3,academics-24,Academics,Assignment deadline moved forward while our section was at the workshop
+academics-24-4,academics-24,Academics,Professor asked me to formally request two more days for the dissertation draft.
+academics-25-1,academics-25,Academics,The professor announced our quiz without telling students away at a competition
+academics-25-2,academics-25,Academics,Could I take a missed class assessment after the sports meet?
+academics-25-3,academics-25,Academics,The test was administered during an approved field visit for my batch
+academics-25-4,academics-25,Academics,I have a sanctioned event leave letter and want to make up a tutorial quiz.
+academics-26-1,academics-26,Academics,I need a quiet exam room as listed in my academic accommodation
+academics-26-2,academics-26,Academics,Can a scribe be arranged for my final paper after a wrist injury?
+academics-26-3,academics-26,Academics,The midterm desk refused the extra time granted by the accessibility coordinator
+academics-26-4,academics-26,Academics,Is my approved accommodation applicable to practical vivas too?
+academics-27-1,academics-27,Academics,The two instructors disagree on whether the research seminar is mandatory
+academics-27-2,academics-27,Academics,Is the induction lecture graded or only recommended?
+academics-27-3,academics-27,Academics,Can our course coordinator confirm which guest sessions count toward the required module?
+academics-27-4,academics-27,Academics,I enrolled before the new seminar rules and don't know if attendance is compulsory for my batch.
+academics-28-1,academics-28,Academics,Do project marks get moderated across panels?
+academics-28-2,academics-28,Academics,Our first evaluator passed the demo while the second marked the whole section incomplete
+academics-28-3,academics-28,Academics,Faculty said scores would be normalised across lab groups and I want to confirm
+academics-28-4,academics-28,Academics,The capstone score sheet shows all zeroes for the panel that was replaced.
+academics-29-1,academics-29,Academics,Can I take a summer course from another campus to complete the degree?
+academics-29-2,academics-29,Academics,Summer registration only lists first-year subjects and I need a third-year repeat
+academics-29-3,academics-29,Academics,will there be a summer maths offering for students on academic probation
+academics-29-4,academics-29,Academics,Is the elective taught during the winter break eligible for graduation credit?
+academics-30-1,academics-30,Academics,What rank or GPA do I need to switch branches next year?
+academics-30-2,academics-30,Academics,I am considering a programme change following my first term results
+academics-30-3,academics-30,Academics,Can someone explain the academic criteria for moving to the electronics branch?
+academics-30-4,academics-30,Academics,Where is the cutoff and seat list for second-year branch migration?
+academics-31-1,academics-31,Academics,The college put me on academic probation and I need advice on what to register for
+academics-31-2,academics-31,Academics,Can I carry a normal load if I failed two subjects?
+academics-31-3,academics-31,Academics,Does the dean have to sign off on reduced credits this term?
+academics-31-4,academics-31,Academics,I need a repeat plan that won't delay progression to the next year.
+academics-32-1,academics-32,Academics,Is an internship report required before the faculty evaluation?
+academics-32-2,academics-32,Academics,My industry supervisor submitted feedback but the internship viva is still pending
+academics-32-3,academics-32,Academics,Can the academic mentor review my fieldwork log before the semester ends?
+academics-32-4,academics-32,Academics,The credit for my completed industrial attachment is missing from the module list.
+academics-33-1,academics-33,Academics,Can our lab batch submit a replacement observation book?
+academics-33-2,academics-33,Academics,My record book was misplaced after faculty collected it for grading
+academics-33-3,academics-33,Academics,Do I redo the calculations or only copy my original lab observations?
+academics-33-4,academics-33,Academics,I submitted the practical notebook under the wrong group and it needs to be assessed.
+academics-34-1,academics-34,Academics,The term grade counts an optional quiz towards my CGPA
+academics-34-2,academics-34,Academics,how do I calculate sgpa when one subject has a pass fail grade
+academics-34-3,academics-34,Academics,My credit-weighted total seems different from the grade card
+academics-34-4,academics-34,Academics,Can the results office explain why an audit subject changed my semester GPA?
+academics-35-1,academics-35,Academics,Our scheduled oral assessment moved while I was off campus
+academics-35-2,academics-35,Academics,Can the statistics viva be moved to another day?
+academics-35-3,academics-35,Academics,Two supervisors gave different times for tomorrow's oral defence
+academics-35-4,academics-35,Academics,I need to change the assessment slot due to an overlapping theory class.
+academics-36-1,academics-36,Academics,My data structures faculty never held the doubt clearing session
+academics-36-2,academics-36,Academics,Are the instructor's office hours still Tuesdays this semester?
+academics-36-3,academics-36,Academics,Need an appointment with the professor to go through my quiz mistakes
+academics-36-4,academics-36,Academics,Is anyone covering coding consultation while the course instructor is away?
+academics-37-1,academics-37,Academics,Can I audit a course outside my programme without a letter grade?
+academics-37-2,academics-37,Academics,I want to sit in on the robotics lectures without adding credits
+academics-37-3,academics-37,Academics,How is the faculty permission for a non-credit paper obtained?
+academics-37-4,academics-37,Academics,"I enrolled as an observer, but the course shows as mandatory on my subject list."
+academics-38-1,academics-38,Academics,Which equations are allowed on the reference sheet for the thermal exam?
+academics-38-2,academics-38,Academics,The exam notice says open book but the professor mentioned lecture notes only
+academics-38-3,academics-38,Academics,Can we carry a non programmable calculator to the engineering maths paper?
+academics-38-4,academics-38,Academics,I need the permitted materials list before the lab practical.
+academics-39-1,academics-39,Academics,Our professor has missed three consecutive classes with no substitute
+academics-39-2,academics-39,Academics,Is there a replacement session for the lecture cancelled during orientation?
+academics-39-3,academics-39,Academics,We have six units to finish and the faculty is on leave until revision week
+academics-39-4,academics-39,Academics,Please help our batch arrange a make-up tutorial before assessment.
+academics-40-1,academics-40,Academics,Can my seminar topic change from water conservation to urban heat?
+academics-40-2,academics-40,Academics,Our approved topic duplicates another group's work and faculty asked us to pick again
+academics-40-3,academics-40,Academics,The proposal deadline closes today and I need academic approval for a revised question
+academics-40-4,academics-40,Academics,I chose the wrong research area for the term paper and want permission to amend it.
+academics-41-1,academics-41,Academics,How do I challenge the plagiarism deduction on my programming assignment?
+academics-41-2,academics-41,Academics,My lab partner and I shared the starter code the professor gave us but both got flagged
+academics-41-3,academics-41,Academics,Can I submit notes showing I authored my essay before the similarity review?
+academics-41-4,academics-41,Academics,The academic integrity panel asked for proof of how I wrote my report.
+academics-42-1,academics-42,Academics,My group needs a borrowing permission for equipment to finish a graded design prototype
+academics-42-2,academics-42,Academics,Can we use the soil lab outside the scheduled practical under staff supervision?
+academics-42-3,academics-42,Academics,We need access to the instrumentation lab for the independent project module
+academics-42-4,academics-42,Academics,Where do I book a supervised workshop slot to complete the assessed build?
+academics-43-1,academics-43,Academics,Could the instructor confirm which optional exercises qualify for bonus marks?
+academics-43-2,academics-43,Academics,The workshop facilitator promised participation credit but my course total has none
+academics-43-3,academics-43,Academics,Does the extra coding problem actually count toward the assignment grade?
+academics-43-4,academics-43,Academics,I completed the offered recovery task after failing the quiz and want the mark updated.
+academics-44-1,academics-44,Academics,"I cannot understand the feedback on my mechanics test, may I see an annotated copy?"
+academics-44-2,academics-44,Academics,Could my dissertation evaluator explain the deductions on the discussion chapter?
+academics-44-3,academics-44,Academics,The essay only has a letter grade and I would like written feedback
+academics-44-4,academics-44,Academics,Can someone tell me which parts of the lab assessment I should improve?
+academics-45-1,academics-45,Academics,My semester abroad modules have different grade bands. How are they converted?
+academics-45-2,academics-45,Academics,How will my exchange course count if the host uses six credit units?
+academics-45-3,academics-45,Academics,Faculty approved the mobility courses but the conversion table is missing
+academics-45-4,academics-45,Academics,The exchange organiser needs an academic equivalence form for an elective.
+academics-46-1,academics-46,Academics,Can I take a term break and continue the curriculum from the same point?
+academics-46-2,academics-46,Academics,I would like to defer my studies for health reasons. What happens to the courses already passed?
+academics-46-3,academics-46,Academics,If I resume next July which academic curriculum applies to me?
+academics-46-4,academics-46,Academics,Need guidance on the allowed period for finishing a degree after interrupting study.
+academics-47-1,academics-47,Academics,Are final projects graded individually if two students share one experiment?
+academics-47-2,academics-47,Academics,My name was included in a group report but only the team lead received marks
+academics-47-3,academics-47,Academics,We were assigned the same project task but the marks differ and I need to understand the rubric
+academics-47-4,academics-47,Academics,The assessment panel has my partner listed as absent though both of us presented.
+academics-48-1,academics-48,Academics,A guest workshop was counted as an absent class even though it was outside the timetable
+academics-48-2,academics-48,Academics,Does attending the industry webinar replace the usual tutorial credit?
+academics-48-3,academics-48,Academics,The course instructor counted an optional trip against our attendance
+academics-48-4,academics-48,Academics,Can I make up the field lecture because I could not join the campus tour?
+academics-49-1,academics-49,Academics,There is no grade appeal option for a lab after the deadline
+academics-49-2,academics-49,Academics,Can a recently published grade still be corrected after results are locked?
+academics-49-3,academics-49,Academics,Faculty says my practical score was entered under another roll number. How do I request the correction?
+academics-49-4,academics-49,Academics,The result office needs approval to reopen our assessment entry before certificates print.
+academics-50-1,academics-50,Academics,Could I move from the research track to course-only for my final year?
+academics-50-2,academics-50,Academics,I have nearly finished the minor but want to drop it before graduation
+academics-50-3,academics-50,Academics,Does the honours option require a different dissertation submission than the regular degree?
+academics-50-4,academics-50,Academics,The elective credits satisfy my home programme but I need guidance for the specialisation.
+hostel-01-1,hostel-01,Hostel,Ceiling fan in my room makes a scraping sound and slows to a stop
+hostel-01-2,hostel-01,Hostel,regulator turns but the fan above the bed won't start
+hostel-01-3,hostel-01,Hostel,There is a clicking noise in the dorm fan whenever the speed is above three
+hostel-01-4,hostel-01,Hostel,"Our room's second fan cord is broken, can the electrician visit?"
+hostel-02-1,hostel-02,Hostel,The washroom tap has been dry since morning
+hostel-02-2,hostel-02,Hostel,There's no water on the third floor for showers or flushing
+hostel-02-3,hostel-02,Hostel,no cold water supply in the west wing again
+hostel-02-4,hostel-02,Hostel,Pressure drops to a trickle in the whole block after seven every night.
+hostel-03-1,hostel-03,Hostel,My mattress is soaked because rain came in from the window frame
+hostel-03-2,hostel-03,Hostel,Water runs down the room wall whenever there is a storm
+hostel-03-3,hostel-03,Hostel,The dorm ceiling leaks near both beds and the paint is coming off
+hostel-03-4,hostel-03,Hostel,Can someone seal the balcony door before the next downpour?
+hostel-04-1,hostel-04,Hostel,The latch is so loose that anyone can push our door open
+hostel-04-2,hostel-04,Hostel,Both keys get stuck in the room lock after a recent repair
+hostel-04-3,hostel-04,Hostel,pls replace the rusted lock on my dorm cupboard
+hostel-04-4,hostel-04,Hostel,The door won't close properly and I'm worried about leaving belongings inside.
+hostel-05-1,hostel-05,Hostel,Could I get a bed on a lower floor because I'm using crutches?
+hostel-05-2,hostel-05,Hostel,My allocated room can't fit my mobility aid. Can I switch blocks?
+hostel-05-3,hostel-05,Hostel,I have permission from the doctor to move closer to ground-floor facilities
+hostel-05-4,hostel-05,Hostel,Can the warden move me somewhere I can reach without stairs while my ankle heals?
+hostel-06-1,hostel-06,Hostel,My roommate regularly brings loud visitors after lights out
+hostel-06-2,hostel-06,Hostel,The person next door plays music until two and we have early lectures
+hostel-06-3,hostel-06,Hostel,Please mediate a room sharing issue about noise and study hours
+hostel-06-4,hostel-06,Hostel,Someone keeps crowding into our four-person room late at night and we need warden assistance.
+hostel-07-1,hostel-07,Hostel,I reported an allocated room as occupied on move-in day
+hostel-07-2,hostel-07,Hostel,There are only three beds in the room assigned to four of us
+hostel-07-3,hostel-07,Hostel,The warden gave me a temporary cot and I need my permanent bed number
+hostel-07-4,hostel-07,Hostel,Freshers arrived today and found our dorm allocation overlaps with returning students.
+hostel-08-1,hostel-08,Hostel,I want to move to another building to share a room with my roommate from last term
+hostel-08-2,hostel-08,Hostel,Can two residents trade room assignments with written permission?
+hostel-08-3,hostel-08,Hostel,Please explain how to request a room change mid semester without medical grounds
+hostel-08-4,hostel-08,Hostel,The other floor has vacancies and our current roommates would all agree to swap.
+hostel-09-1,hostel-09,Hostel,There are ants in the drawers even though we don't store food
+hostel-09-2,hostel-09,Hostel,Cockroaches have appeared around the dorm drains for several nights
+hostel-09-3,hostel-09,Hostel,We found bedbugs by the bed frame; neighbouring rooms have them too
+hostel-09-4,hostel-09,Hostel,Mosquitoes are breeding in the unused buckets outside the residency corridor.
+hostel-10-1,hostel-10,Hostel,The washroom cleaning has not happened in four days
+hostel-10-2,hostel-10,Hostel,The hall smells because the cleaners haven't collected the dustbin
+hostel-10-3,hostel-10,Hostel,"please clean the bathroom near the back staircase, the floor is filthy"
+hostel-10-4,hostel-10,Hostel,The housekeeping schedule is posted but the entire wing seems to have been missed.
+hostel-11-1,hostel-11,Hostel,Today's mess dal had a piece of plastic in it
+hostel-11-2,hostel-11,Hostel,Our rice looked mouldy and students returned their trays
+hostel-11-3,hostel-11,Hostel,Lunch had an insect in the vegetables. Can someone check the kitchen?
+hostel-11-4,hostel-11,Hostel,The serving spoon fell on the floor and an attendant put it straight into the food.
+hostel-12-1,hostel-12,Hostel,Is there a vegetarian option after the mess changed its menu?
+hostel-12-2,hostel-12,Hostel,We were promised a suitable meal for students fasting but it has not been available
+hostel-12-3,hostel-12,Hostel,The dining hall keeps running out of Jain food before our late class finishes
+hostel-12-4,hostel-12,Hostel,I'd like to request a dairy free dinner option in the residence canteen.
+hostel-13-1,hostel-13,Hostel,Can dinner stay open fifteen minutes for students returning from evening labs?
+hostel-13-2,hostel-13,Hostel,The gate at the dining hall shut earlier than the displayed hours
+hostel-13-3,hostel-13,Hostel,I finish my practical at eight thirty. What time does the mess stop serving?
+hostel-13-4,hostel-13,Hostel,Breakfast hours clash with the shuttle time for our hostel block.
+hostel-14-1,hostel-14,Hostel,The mess seating area is too crowded and there are broken benches
+hostel-14-2,hostel-14,Hostel,Could the dining hall open the unused row of tables at lunch?
+hostel-14-3,hostel-14,Hostel,We're eating on the stairs since one section of the refectory is closed
+hostel-14-4,hostel-14,Hostel,A dining bench tipped over and the screws have come loose.
+hostel-15-1,hostel-15,Hostel,The purifier tastes metallic on the second floor
+hostel-15-2,hostel-15,Hostel,Water from the drinking station has visible particles and a bad smell
+hostel-15-3,hostel-15,Hostel,The filter indicator has been red all week; please check the dispenser
+hostel-15-4,hostel-15,Hostel,no drinking water in block C because the cooler is broken
+hostel-16-1,hostel-16,Hostel,The shower geyser trips off within a minute
+hostel-16-2,hostel-16,Hostel,We only get cold water despite the morning hot water schedule
+hostel-16-3,hostel-16,Hostel,can the warden arrange repair of the boiler upstairs
+hostel-16-4,hostel-16,Hostel,Temperature is fine everywhere except the bathroom beside my room.
+hostel-17-1,hostel-17,Hostel,Power sockets beside my dorm bed spark when I plug in the lamp
+hostel-17-2,hostel-17,Hostel,The switchboard plate fell off in the common room
+hostel-17-3,hostel-17,Hostel,"electrician needed, one outlet is burnt in our room"
+hostel-17-4,hostel-17,Hostel,The extension fitted by maintenance became hot even without a charger connected.
+hostel-18-1,hostel-18,Hostel,The tube light in our corridor flickers all night
+hostel-18-2,hostel-18,Hostel,My room light stopped working and the spare bulb doesn't fit the holder
+hostel-18-3,hostel-18,Hostel,staircase light near the wing entrance is out
+hostel-18-4,hostel-18,Hostel,The lobby gets pitch dark after six since the overhead fixtures stopped working.
+hostel-19-1,hostel-19,Hostel,The dorm washing machine has held my clothes behind the locked door
+hostel-19-2,hostel-19,Hostel,One washer floods the laundry room on the spin cycle
+hostel-19-3,hostel-19,Hostel,I paid for laundry and they gave me a different student's bedsheet
+hostel-19-4,hostel-19,Hostel,Could the residence manager post pickup times for the contracted laundry?
+hostel-20-1,hostel-20,Hostel,Buckets of waste are pooling behind the dorm entrance
+hostel-20-2,hostel-20,Hostel,No one emptied the floor rubbish bins during break
+hostel-20-3,hostel-20,Hostel,The compost area smell reaches every room on the south side
+hostel-20-4,hostel-20,Hostel,Please arrange for sanitation staff to collect the heaps near the residence gate.
+hostel-21-1,hostel-21,Hostel,How late can I return after the university festival?
+hostel-21-2,hostel-21,Hostel,My class trip bus reaches campus after curfew. Where do I get entry permission?
+hostel-21-3,hostel-21,Hostel,The guard asked me to get a letter for entering the residence after hours
+hostel-21-4,hostel-21,Hostel,Can the warden approve late entry for tomorrow's competition team?
+hostel-22-1,hostel-22,Hostel,The residence security register shows me outside after I signed in
+hostel-22-2,hostel-22,Hostel,Guard issued a curfew warning even though I returned before nine
+hostel-22-3,hostel-22,Hostel,I got the wrong out-time recorded on my physical gate log
+hostel-22-4,hostel-22,Hostel,Who can fix yesterday's entry in the warden's late arrival book?
+hostel-23-1,hostel-23,Hostel,Can my parent visit the allocated room during move-in?
+hostel-23-2,hostel-23,Hostel,Do guests have to wait at the front desk instead of the residence lounge?
+hostel-23-3,hostel-23,Hostel,Where do we ask the warden for a visitor pass on Sundays?
+hostel-23-4,hostel-23,Hostel,Hostel security turned away my family even though visiting hours had just started.
+hostel-24-1,hostel-24,Hostel,What is the checkout checklist for moving out over summer?
+hostel-24-2,hostel-24,Hostel,Where should I turn in my room key and bedding at semester end?
+hostel-24-3,hostel-24,Hostel,Do I empty the cupboard if I'm returning to this room next term?
+hostel-24-4,hostel-24,Hostel,The residence staff asked for a room inspection before I can vacate.
+hostel-25-1,hostel-25,Hostel,My chair has one cracked leg and the tabletop wobbles
+hostel-25-2,hostel-25,Hostel,Can we get another study desk instead of sharing one between three beds?
+hostel-25-3,hostel-25,Hostel,On moving in I found the dorm bed frame bent and noisy
+hostel-25-4,hostel-25,Hostel,The cupboard shelf in my room collapsed under two books.
+hostel-26-1,hostel-26,Hostel,Can we have the exhaust vent fixed in the shared bathroom?
+hostel-26-2,hostel-26,Hostel,There's no air circulation in the corridor after the vents were covered
+hostel-26-3,hostel-26,Hostel,The window in the laundry room is painted shut and it gets very humid
+hostel-26-4,hostel-26,Hostel,A fan in the residence reading hall is the only ventilation and it has stopped.
+hostel-27-1,hostel-27,Hostel,The toilet cistern keeps flushing itself
+hostel-27-2,hostel-27,Hostel,A wash basin drains into the floor instead of down the pipe
+hostel-27-3,hostel-27,Hostel,One stall has been blocked since yesterday morning and it is overflowing
+hostel-27-4,hostel-27,Hostel,The flush handle broke in the bathroom opposite room 312.
+hostel-28-1,hostel-28,Hostel,The shared shower has no latch and the curtain rail snapped
+hostel-28-2,hostel-28,Hostel,Please replace the missing privacy panel in the ladies' washroom
+hostel-28-3,hostel-28,Hostel,Shower cubicle door won't shut now that its hinge bent
+hostel-28-4,hostel-28,Hostel,We need a partition between the new shower stalls in our wing.
+hostel-29-1,hostel-29,Hostel,The residence lift stops unevenly above the floor
+hostel-29-2,hostel-29,Hostel,The elevator in our block hasn't worked for a week
+hostel-29-3,hostel-29,Hostel,Could maintenance restore the ramp handrail near the dorm lobby?
+hostel-29-4,hostel-29,Hostel,The lift sounds its alarm when closing despite being empty.
+hostel-30-1,hostel-30,Hostel,A stray dog is sleeping inside the snack area by the dorm stairs
+hostel-30-2,hostel-30,Hostel,Pigeons keep getting into the laundry balcony through broken netting
+hostel-30-3,hostel-30,Hostel,Monkeys pulled food from the dining hall window this morning
+hostel-30-4,hostel-30,Hostel,There's an animal trapped in the duct above the residence common area.
+hostel-31-1,hostel-31,Hostel,Can someone review the corridor camera footage for a parcel taken from my door?
+hostel-31-2,hostel-31,Hostel,My bicycle vanished from the residence cycle rack and the guard said to report it
+hostel-31-3,hostel-31,Hostel,Someone removed my clothes from the drying area and didn't return them
+hostel-31-4,hostel-31,Hostel,I lost my spare key somewhere on the dorm floor and need the lock checked.
+hostel-32-1,hostel-32,Hostel,Could we book the residence common room for a small floor meeting?
+hostel-32-2,hostel-32,Hostel,Our study group wants to use the dorm lounge until ten
+hostel-32-3,hostel-32,Hostel,Who opens the television room on weekends?
+hostel-32-4,hostel-32,Hostel,The shared reading room is locked every evening despite the notice saying it should be open.
+hostel-33-1,hostel-33,Hostel,The hostel vending machine took my coin without dispensing water
+hostel-33-2,hostel-33,Hostel,A food vending slot is jammed under the residence stairs
+hostel-33-3,hostel-33,Hostel,The snack machine beside our wing is empty every weekend
+hostel-33-4,hostel-33,Hostel,The machine in the common room delivered an expired packet.
+hostel-34-1,hostel-34,Hostel,Can the warden sign permission to keep my bedding in storage over break?
+hostel-34-2,hostel-34,Hostel,Is there a place to leave trunks until hostels reopen?
+hostel-34-3,hostel-34,Hostel,I need to retrieve something from the luggage room before the office closes
+hostel-34-4,hostel-34,Hostel,The residence storekeeper gave my storage shelf number to another student.
+hostel-35-1,hostel-35,Hostel,The fire exit on our floor is blocked by extra beds
+hostel-35-2,hostel-35,Hostel,A smoke detector in the dorm corridor keeps beeping and needs a battery
+hostel-35-3,hostel-35,Hostel,The evacuation map is missing after the residence entrance was moved
+hostel-35-4,hostel-35,Hostel,There is no visible extinguisher next to the kitchen stairs.
+hostel-36-1,hostel-36,Hostel,The common hall air conditioner blows warm air
+hostel-36-2,hostel-36,Hostel,Heat in upper-floor dorm rooms is unusually bad after the cooling system went down
+hostel-36-3,hostel-36,Hostel,The cooler started leaking on the plug point beside my bed
+hostel-36-4,hostel-36,Hostel,Request service for a fixed dorm AC unit with a damaged remote.
+hostel-37-1,hostel-37,Hostel,Our floor was skipped during the pest control visit
+hostel-37-2,hostel-37,Hostel,Can housekeeping tell me when rooms must be vacated for fumigation?
+hostel-37-3,hostel-37,Hostel,Will the insect spray be safe for residents remaining in the wing that afternoon?
+hostel-37-4,hostel-37,Hostel,We got a notice about extermination and need a new appointment for the locked room.
+hostel-38-1,hostel-38,Hostel,I dropped a bottle down the drain in the bathroom courtyard and it is backed up
+hostel-38-2,hostel-38,Hostel,Stagnant water is collecting under the dorm walkway near the drainage grill
+hostel-38-3,hostel-38,Hostel,The drain beside the residence entrance smells after every spell of rain
+hostel-38-4,hostel-38,Hostel,Our block has sewage backing up from a pipe under the staircase.
+hostel-39-1,hostel-39,Hostel,There is a broken step between the second and third floors
+hostel-39-2,hostel-39,Hostel,Tiles by the residence laundry are loose and someone tripped
+hostel-39-3,hostel-39,Hostel,The stair railing has pulled out of the wall beside the mess access
+hostel-39-4,hostel-39,Hostel,Part of the dorm footpath is collapsing into a small hole.
+hostel-40-1,hostel-40,Hostel,I lost my residence access card and need a temporary pass from the guard
+hostel-40-2,hostel-40,Hostel,The key issued by the warden opens a different room
+hostel-40-3,hostel-40,Hostel,Does the hostel desk have a spare key until my roommate returns?
+hostel-40-4,hostel-40,Hostel,Both residents are locked outside after the room key disappeared.
+hostel-41-1,hostel-41,Hostel,Food portions in the refectory are much smaller this week
+hostel-41-2,hostel-41,Hostel,Please check why the residence cooks stopped serving fruit at lunch
+hostel-41-3,hostel-41,Hostel,The mess is giving one spoon of curry and refusing extra
+hostel-41-4,hostel-41,Hostel,Can we ask the dining manager to review the breakfast portions?
+hostel-42-1,hostel-42,Hostel,I only arrived last night and nobody told me the dining or room inspection rules
+hostel-42-2,hostel-42,Hostel,Can newcomers get a copy of the residence handbook?
+hostel-42-3,hostel-42,Hostel,Where do residents sign the warden's floor register at the start of term?
+hostel-42-4,hostel-42,Hostel,Is borrowing a kettle allowed in our dorm or against the room policy?
+hostel-43-1,hostel-43,Hostel,Can I opt out of hostel dining for a week while I am away on exchange?
+hostel-43-2,hostel-43,Hostel,I need to pause the meal plan over break and resume on Sunday
+hostel-43-3,hostel-43,Hostel,What is the deadline to sign up for meals after changing residence?
+hostel-43-4,hostel-43,Hostel,The mess manager has kept me on the meal list after I vacated.
+hostel-44-1,hostel-44,Hostel,My meal is marked as collected but I had not entered the dining hall
+hostel-44-2,hostel-44,Hostel,Dining staff gave my packed dinner to another room
+hostel-44-3,hostel-44,Hostel,The physical coupon for lunch was torn by the attendant and wouldn't be accepted
+hostel-44-4,hostel-44,Hostel,My assigned mess is not honouring the meal token the warden issued.
+hostel-45-1,hostel-45,Hostel,The dryer door is broken and one student nearly cut their hand
+hostel-45-2,hostel-45,Hostel,Can someone fix the exposed wire on the shared iron near laundry?
+hostel-45-3,hostel-45,Hostel,Laundry area floor is slick and there is no warning sign
+hostel-45-4,hostel-45,Hostel,A maintenance trolley was left across the path outside the washing room.
+hostel-46-1,hostel-46,Hostel,When do room inspections take place during the semester?
+hostel-46-2,hostel-46,Hostel,The warden left an inspection slip while I was away and I need a second visit
+hostel-46-3,hostel-46,Hostel,Can I be present when residence staff inspect the cupboard?
+hostel-46-4,hostel-46,Hostel,We were told to prepare for an inventory check but have not been given a date.
+hostel-47-1,hostel-47,Hostel,Is there any way to get temporary housing for the week before exams?
+hostel-47-2,hostel-47,Hostel,I commute normally but need a campus bed for two early practicals
+hostel-47-3,hostel-47,Hostel,The residence closes for the holiday and my train is a day later
+hostel-47-4,hostel-47,Hostel,Can our visiting debate team use vacant rooms in the block overnight?
+hostel-48-1,hostel-48,Hostel,Our room electricity went out after the backup switched on
+hostel-48-2,hostel-48,Hostel,Whole residence wing has no power while the teaching blocks have it
+hostel-48-3,hostel-48,Hostel,The circuit for one dorm floor keeps tripping at dinner time
+hostel-48-4,hostel-48,Hostel,Can maintenance check why the hostel generator isn't carrying the east block tonight?
+hostel-49-1,hostel-49,Hostel,My canteen tray was unwashed twice in the same meal
+hostel-49-2,hostel-49,Hostel,Dinner counter has no handwashing soap and the glasses are greasy
+hostel-49-3,hostel-49,Hostel,The mess floor is covered in spilled food and needs cleaning now
+hostel-49-4,hostel-49,Hostel,The meal service staff keep putting clean plates beside the garbage container.
+hostel-50-1,hostel-50,Hostel,The glass on my window shattered and the frame is exposed
+hostel-50-2,hostel-50,Hostel,We were assigned a dorm with a torn mosquito screen
+hostel-50-3,hostel-50,Hostel,The curtain rod over my bed fell overnight
+hostel-50-4,hostel-50,Hostel,Window doesn't stay open and slammed onto my fingers this afternoon.
+technical-01-1,technical-01,Technical Support,Campus Wi-Fi shows connected in my hostel but pages never load
+technical-01-2,technical-01,Technical Support,"I have mobile data in the dorm, but the campus wireless drops every few minutes"
+technical-01-3,technical-01,Technical Support,hostel wifi says no internet even right next to the access point
+technical-01-4,technical-01,Technical Support,Can IT check the wireless signal in the west residence wing?
+technical-02-1,technical-02,Technical Support,The network asks me to sign in over and over after I accept the terms
+technical-02-2,technical-02,Technical Support,The campus Wi-Fi login screen comes up blank
+technical-02-3,technical-02,Technical Support,I enter my network account and get sent back to the captive portal
+technical-02-4,technical-02,Technical Support,The wireless sign-on page shows an invalid certificate on all browsers.
+technical-03-1,technical-03,Technical Support,The college app tells me authentication failed after I reset my password
+technical-03-2,technical-03,Technical Support,My student ID works in email but the mobile app rejects the same login
+technical-03-3,technical-03,Technical Support,signed out overnight and now the app says account disabled
+technical-03-4,technical-03,Technical Support,My dashboard credentials work on the site but never in the Android app.
+technical-04-1,technical-04,Technical Support,My phone broke and I can no longer approve the college account MFA prompts
+technical-04-2,technical-04,Technical Support,I need a fresh authenticator setup code after switching devices
+technical-04-3,technical-04,Technical Support,Two-factor code arrives late and expires before I type it
+technical-04-4,technical-04,Technical Support,The verification app is still linked to my old handset.
+technical-05-1,technical-05,Technical Support,The student portal returns a server error when I open the fees tab
+technical-05-2,technical-05,Technical Support,Fee payment failed online before the bank page loaded
+technical-05-3,technical-05,Technical Support,"The payment gateway freezes at the OTP screen, and I haven't been charged"
+technical-05-4,technical-05,Technical Support,The online tuition checkout loops back to a blank screen when I select UPI.
+technical-06-1,technical-06,Technical Support,The college timetable page is cut off on Safari
+technical-06-2,technical-06,Technical Support,All buttons overlap on my phone after the portal update
+technical-06-3,technical-06,Technical Support,"I can view the dashboard in Chrome, but the mobile menu won't open in Firefox"
+technical-06-4,technical-06,Technical Support,The college website's layout hides the attendance filter on small screens.
+technical-07-1,technical-07,Technical Support,An error says my assignment file is too large even when it's below the limit
+technical-07-2,technical-07,Technical Support,My upload reaches 100 per cent and Moodle displays a network exception
+technical-07-3,technical-07,Technical Support,lms won't accept my pdf it keeps saying upload unsuccessful
+technical-07-4,technical-07,Technical Support,The coursework submission form crashes whenever I attach the lab report.
+technical-08-1,technical-08,Technical Support,The reset password link in my student inbox already says expired when it arrives
+technical-08-2,technical-08,Technical Support,I can't open the account recovery mail because the URL is invalid
+technical-08-3,technical-08,Technical Support,The portal says reset successful but the new password isn't accepted
+technical-08-4,technical-08,Technical Support,"forgot credentials, the recovery email button isn't sending anything"
+technical-09-1,technical-09,Technical Support,The lab desktop won't see the USB mouse after boot
+technical-09-2,technical-09,Technical Support,The last row computers keep restarting during our practice session
+technical-09-3,technical-09,Technical Support,PC 14 in the software lab gets stuck on a blue error screen
+technical-09-4,technical-09,Technical Support,My assigned terminal can't launch the desktop after an update.
+technical-10-1,technical-10,Technical Support,All computers in the first lab say the software licence server cannot be reached
+technical-10-2,technical-10,Technical Support,I need the campus proxy settings for the licensed CAD application
+technical-10-3,technical-10,Technical Support,The university MATLAB activation key refuses to validate
+technical-10-4,technical-10,Technical Support,Can IT renew the statistics package licence used in the computing lab?
+technical-11-1,technical-11,Technical Support,I can receive mail to my student address but cannot send anything
+technical-11-2,technical-11,Technical Support,Outlook keeps prompting for my college mailbox password every minute
+technical-11-3,technical-11,Technical Support,Mail to my campus account is bouncing with a storage quota warning
+technical-11-4,technical-11,Technical Support,Our campus email server rejects attachments sent from the official account.
+technical-12-1,technical-12,Technical Support,The streaming link for the virtual lecture displays connection closed
+technical-12-2,technical-12,Technical Support,"Camera permissions work elsewhere, just the university meeting room shows black"
+technical-12-3,technical-12,Technical Support,The online class platform won't pass audio through to my headphones
+technical-12-4,technical-12,Technical Support,Class video loads for thirty seconds before the player stops with a codec error.
+technical-13-1,technical-13,Technical Support,The printer in the library sees the file but never releases the job
+technical-13-2,technical-13,Technical Support,"My print credit is available, the campus printer stays offline"
+technical-13-3,technical-13,Technical Support,The print station keeps displaying a stuck job from yesterday
+technical-13-4,technical-13,Technical Support,can IT add the third floor printer to my laptop again
+technical-14-1,technical-14,Technical Support,My laptop is regularly losing its IP address after connecting via Ethernet
+technical-14-2,technical-14,Technical Support,The wired network in the seminar lab says unidentified
+technical-14-3,technical-14,Technical Support,Ethernet works in one teaching block but the desk port in the lab is dead
+technical-14-4,technical-14,Technical Support,Windows shows a duplicate IP warning when I use the cable in room 4.
+technical-15-1,technical-15,Technical Support,The distant library search page is unavailable off campus even with the VPN
+technical-15-2,technical-15,Technical Support,VPN login succeeds and then the tunnel disconnects instantly
+technical-15-3,technical-15,Technical Support,The institute VPN setup profile isn't accepted by my laptop
+technical-15-4,technical-15,Technical Support,How do I get the approved client configured for remote access to campus journals?
+technical-16-1,technical-16,Technical Support,I received an email pretending to be campus IT and asking for my login
+technical-16-2,technical-16,Technical Support,Someone sent a password reset QR code from an unfamiliar address
+technical-16-3,technical-16,Technical Support,I clicked a suspicious link in my student email and want IT to check my account
+technical-16-4,technical-16,Technical Support,A mail asking us to verify hostel Wi-Fi credentials looks fake.
+technical-17-1,technical-17,Technical Support,Why does the portal say session expired as soon as I sign in?
+technical-17-2,technical-17,Technical Support,Student dashboard logs me out between any two clicks
+technical-17-3,technical-17,Technical Support,My account stays open in a private window but loops to login normally
+technical-17-4,technical-17,Technical Support,Every time I open another tab the campus site invalidates the first session.
+technical-18-1,technical-18,Technical Support,The lab projector will not detect HDMI on any laptop
+technical-18-2,technical-18,Technical Support,The classroom display shows no signal even when cast is connected
+technical-18-3,technical-18,Technical Support,Our seminar screen keeps flickering and losing the laptop feed
+technical-18-4,technical-18,Technical Support,Can IT configure the wireless display receiver in the lecture room?
+technical-19-1,technical-19,Technical Support,A shared drive folder is saying permission denied after my group joined
+technical-19-2,technical-19,Technical Support,The college cloud files only open for one student
+technical-19-3,technical-19,Technical Support,Can IT restore a school cloud folder deleted by sync?
+technical-19-4,technical-19,Technical Support,My office account can't open the class documents despite the shared link having been approved.
+technical-20-1,technical-20,Technical Support,The barcode scanner won't read the digital student card
+technical-20-2,technical-20,Technical Support,My campus app only shows an empty square instead of the access QR
+technical-20-3,technical-20,Technical Support,"I can't save the new digital ID, the screen closes on tapping download"
+technical-20-4,technical-20,Technical Support,The mobile card displays an error after the last app update.
+technical-21-1,technical-21,Technical Support,Grades page loads only the header for all subjects
+technical-21-2,technical-21,Technical Support,Results download button starts a file which is always zero bytes
+technical-21-3,technical-21,Technical Support,The grade viewer says unexpected token on refresh
+technical-21-4,technical-21,Technical Support,Can someone fix the results page? It crashes even before displaying any marks.
+technical-22-1,technical-22,Technical Support,An accessibility shortcut stopped working on the campus portal
+technical-22-2,technical-22,Technical Support,The timetable dialog traps keyboard focus so I can't close it with Tab or Escape
+technical-22-3,technical-22,Technical Support,Screen reader isn't announcing the submit button in the student console
+technical-22-4,technical-22,Technical Support,Portal has white text on white when I turn on high contrast mode.
+technical-23-1,technical-23,Technical Support,The technical club VM isn't getting a network adapter at startup
+technical-23-2,technical-23,Technical Support,Student virtual lab says the session pool is exhausted since morning
+technical-23-3,technical-23,Technical Support,remote desktop to the coding lab stuck at configuring
+technical-23-4,technical-23,Technical Support,I can log in to the practice environment but the desktop is black.
+technical-24-1,technical-24,Technical Support,The campus LMS account has never synced with my new email address
+technical-24-2,technical-24,Technical Support,Course assignments vanished after I was moved to the new single sign-on system
+technical-24-3,technical-24,Technical Support,The integration shows two separate online learning profiles with different access
+technical-24-4,technical-24,Technical Support,My linked course app is pointing to an old student directory account.
+technical-25-1,technical-25,Technical Support,My institute laptop shows a malware alert each time the login page opens
+technical-25-2,technical-25,Technical Support,Security software suddenly quarantined the campus VPN installer
+technical-25-3,technical-25,Technical Support,The managed lab PC has a warning that its antivirus protection expired
+technical-25-4,technical-25,Technical Support,I got an infected USB warning on the department computer and need IT to check.
+technical-26-1,technical-26,Technical Support,Download for the exam software is broken on the installation page
+technical-26-2,technical-26,Technical Support,Safe assessment browser closes during the system check
+technical-26-3,technical-26,Technical Support,The remote proctoring tool can't find my webcam even though it works in the camera app
+technical-26-4,technical-26,Technical Support,Can IT help fix the permissions message in the exam launcher?
+technical-27-1,technical-27,Technical Support,The attendance app is showing an error before it can scan the class QR code
+technical-27-2,technical-27,Technical Support,"Barcode opens camera, but scanning says the service is unavailable"
+technical-27-3,technical-27,Technical Support,The digital roll call app isn't saving scans on any phone in the room
+technical-27-4,technical-27,Technical Support,Can IT investigate why the check-in screen freezes before it submits?
+technical-28-1,technical-28,Technical Support,The campus placement portal gives error 502 when I upload my resume
+technical-28-2,technical-28,Technical Support,Job listings disappeared from the site after the last patch
+technical-28-3,technical-28,Technical Support,The recruiter page works for classmates but my browser console shows a failed request
+technical-28-4,technical-28,Technical Support,Placement site is giving database unavailable as soon as I sign in.
+technical-29-1,technical-29,Technical Support,My hostel leave form keeps crashing before I can submit it
+technical-29-2,technical-29,Technical Support,Room allocation site displays an error when loading the list of blocks
+technical-29-3,technical-29,Technical Support,"The warden accepted my leave, but the application tracker returns a server error"
+technical-29-4,technical-29,Technical Support,Residence booking app can't load on any of our phones since the patch.
+technical-30-1,technical-30,Technical Support,Can IT retrieve the file I accidentally deleted from the university computer?
+technical-30-2,technical-30,Technical Support,I overwrote a shared lab report and want to restore the previous cloud version
+technical-30-3,technical-30,Technical Support,"The shared drive wiped my downloads after sign out, are there backups?"
+technical-30-4,technical-30,Technical Support,Department storage has disappeared and we need our presentation files recovered.
+technical-31-1,technical-31,Technical Support,The domain for the student portal won't resolve from campus DNS
+technical-31-2,technical-31,Technical Support,University site only works when I connect via phone data
+technical-31-3,technical-31,Technical Support,Campus network can open the homepage but subdomains time out
+technical-31-4,technical-31,Technical Support,My browser says server address could not be found for the library catalogue.
+technical-32-1,technical-32,Technical Support,How do I add an alternate mailbox alias to my online account?
+technical-32-2,technical-32,Technical Support,The university mail client is still showing my old display name after the directory update
+technical-32-3,technical-32,Technical Support,My email alias is not getting any messages forwarded to the main campus address
+technical-32-4,technical-32,Technical Support,IT needs to change the default reply address because recipients see the old domain.
+technical-33-1,technical-33,Technical Support,The campus software distribution site won't let me download the Mac installer
+technical-33-2,technical-33,Technical Support,A required app doesn't have a build for my operating system on the university mirror
+technical-33-3,technical-33,Technical Support,The institute package link gives file missing even after I sign in
+technical-33-4,technical-33,Technical Support,Can someone repair the student software repository? Every download stops near the end.
+technical-34-1,technical-34,Technical Support,Scheduled network maintenance was meant to finish at six but sites are still offline
+technical-34-2,technical-34,Technical Support,Entire academic block lost internet and cable access this morning
+technical-34-3,technical-34,Technical Support,The status dashboard is green but nobody on our floor can reach external sites
+technical-34-4,technical-34,Technical Support,The Wi-Fi and the wired connection went down together and there is no outage announcement.
+technical-35-1,technical-35,Technical Support,My lab workstation clock is one day behind so university login fails
+technical-35-2,technical-35,Technical Support,Browser certificate errors only happen on computer 32 and its time is wrong
+technical-35-3,technical-35,Technical Support,IT policy blocked system time settings on the practice PCs
+technical-35-4,technical-35,Technical Support,Can the campus network sync the system clocks across lab machines?
+technical-36-1,technical-36,Technical Support,The campus app has the wrong language after an update and settings won't save
+technical-36-2,technical-36,Technical Support,I select English in the site but it switches back on every screen
+technical-36-3,technical-36,Technical Support,The student portal reset all notification settings and now changes don't stick
+technical-36-4,technical-36,Technical Support,Local settings in the university mobile app revert each time I close it.
+technical-37-1,technical-37,Technical Support,An academic building access kiosk isn't sending the pass to my phone
+technical-37-2,technical-37,Technical Support,Visitor registration display stays on loading even after I scan the code
+technical-37-3,technical-37,Technical Support,Can IT restart the entry tablet? It shows a system update error instead of the sign-in form
+technical-37-4,technical-37,Technical Support,The seminar check-in touchscreen cannot respond anywhere on the screen.
+technical-38-1,technical-38,Technical Support,The portal only ever sends a blank acknowledgement PDF
+technical-38-2,technical-38,Technical Support,Downloaded registration files all give corrupted document errors
+technical-38-3,technical-38,Technical Support,The confirmation generator exits before creating my form
+technical-38-4,technical-38,Technical Support,"I can't open any university-generated allocation downloads, but regular PDFs work fine."
+technical-39-1,technical-39,Technical Support,Wifi works for my phone but the campus network blocks my laptop when it rotates its MAC address
+technical-39-2,technical-39,Technical Support,How do I register a replacement laptop on the campus network?
+technical-39-3,technical-39,Technical Support,Device quota shows the two old phones I sold and I can't add the new one
+technical-39-4,technical-39,Technical Support,The wireless register says my tablet is already assigned to an unknown user.
+technical-40-1,technical-40,Technical Support,Our cloud storage app says offline when it is connected to a working network
+technical-40-2,technical-40,Technical Support,Two versions of the same file keep replacing each other in the class folder
+technical-40-3,technical-40,Technical Support,The desktop sync client stuck at preparing after the drive migration
+technical-40-4,technical-40,Technical Support,My college OneDrive stopped updating any shared documents on my laptop.
+technical-41-1,technical-41,Technical Support,I enabled browser notifications but campus emergency alerts are missing
+technical-41-2,technical-41,Technical Support,The college app sends every announcement four times after the upgrade
+technical-41-3,technical-41,Technical Support,Email notices stopped arriving after I toggled subscriptions
+technical-41-4,technical-41,Technical Support,The timetable notification service sends an event a day after it happened.
+technical-42-1,technical-42,Technical Support,My official account password works on the web but IMAP keeps rejecting it
+technical-42-2,technical-42,Technical Support,Can the service desk share the configuration for campus mail on Apple Mail?
+technical-42-3,technical-42,Technical Support,The incoming server field was changed and mail now fails to sync on the iPad
+technical-42-4,technical-42,Technical Support,My mail client asks which campus SMTP port to use and I can't find the setup notes.
+technical-43-1,technical-43,Technical Support,"The digital library says download limit reached on every item, even ones I haven't opened"
+technical-43-2,technical-43,Technical Support,"E-book reader buffers, then returns a blank page for every title"
+technical-43-3,technical-43,Technical Support,The journal PDF viewer keeps redirecting to the university sign-in after I authenticate
+technical-43-4,technical-43,Technical Support,Full-text links in the library search are all leading to a server error.
+technical-44-1,technical-44,Technical Support,When I submit an online event registration the confirmation button stays disabled
+technical-44-2,technical-44,Technical Support,The college event form refuses to let me type my number even when it matches the example
+technical-44-3,technical-44,Technical Support,Our group can't use the registration form because its dropdown has no options
+technical-44-4,technical-44,Technical Support,The event page refreshes before saving any of the entered details.
+technical-45-1,technical-45,Technical Support,Bank form in the campus portal does not load dropdowns for any browser
+technical-45-2,technical-45,Technical Support,Scholarship upload screen won't scroll past the signature field on a tablet
+technical-45-3,technical-45,Technical Support,Digital document form says invalid request even with all fields filled
+technical-45-4,technical-45,Technical Support,Could the portal team repair the verification box? It never loads for scholarship applicants.
+technical-46-1,technical-46,Technical Support,The makerspace workstations are stuck updating at login
+technical-46-2,technical-46,Technical Support,The campus-managed Mac asked me for a recovery key after patching
+technical-46-3,technical-46,Technical Support,Every reboot starts installing the same update from scratch on the lab PC
+technical-46-4,technical-46,Technical Support,Student computer in the library shows a system rollback warning and refuses to start.
+technical-47-1,technical-47,Technical Support,The classroom microphone doesn't appear as an audio input on the lectern PC
+technical-47-2,technical-47,Technical Support,Sound only plays through the left speaker after the media system update
+technical-47-3,technical-47,Technical Support,We can't hear the seminar call because the lecture hall audio keeps dropping
+technical-47-4,technical-47,Technical Support,The PC can see the recording mixer but the driver fails to load.
+technical-48-1,technical-48,Technical Support,The student portal says my email has already been used when setting up access
+technical-48-2,technical-48,Technical Support,First-time account activation page returns no such student after I enter my issued ID
+technical-48-3,technical-48,Technical Support,New onboarding credentials give an internal error after verification
+technical-48-4,technical-48,Technical Support,My activation message is stuck in pending even after I followed the direct sign-up link.
+technical-49-1,technical-49,Technical Support,Mobile app became unusable after system font size was increased
+technical-49-2,technical-49,Technical Support,The chatbot help widget covers the sign-in button and cannot be dismissed
+technical-49-3,technical-49,Technical Support,Dashboard text disappears when I zoom past 125%
+technical-49-4,technical-49,Technical Support,University site ignores the reduced-motion setting and jumps away from the form.
+technical-50-1,technical-50,Technical Support,The campus API client provided by the lab says the service address is invalid
+technical-50-2,technical-50,Technical Support,Student computing cluster won't recognise my approved SSH key
+technical-50-3,technical-50,Technical Support,The research workstation file transfer tool fails with protocol mismatch after a system update
+technical-50-4,technical-50,Technical Support,My compute job is rejected because the shared student machine does not load our Python environment.
+administration-01-1,administration-01,Administration,Please issue a bonafide certificate for my student travel concession
+administration-01-2,administration-01,Administration,I need a proof of enrollment letter with the official seal for the bank
+administration-01-3,administration-01,Administration,how many days for student status certificate for passport verification
+administration-01-4,administration-01,Administration,My internship employer needs a college letter stating I'm enrolled full time.
+administration-02-1,administration-02,Administration,I need sealed transcripts sent to an overseas university
+administration-02-2,administration-02,Administration,Can I order an extra official grade transcript for a postgraduate application?
+administration-02-3,administration-02,Administration,The courier never delivered my certified academic record
+administration-02-4,administration-02,Administration,Do transcripts for alumni have to be collected in person?
+administration-03-1,administration-03,Administration,My surname is misspelled on the official admission record
+administration-03-2,administration-03,Administration,Can the records office update my father's name after I submit an Aadhaar copy?
+administration-03-3,administration-03,Administration,Please correct the birth date that appears on my student profile and certificates
+administration-03-4,administration-03,Administration,I legally changed my name and need it updated before convocation.
+administration-04-1,administration-04,Administration,The bank deducted my semester fee but the university ledger still shows an outstanding balance
+administration-04-2,administration-04,Administration,I have the transaction reference for a successful fee payment. Can someone reconcile it?
+administration-04-3,administration-04,Administration,"money debited yesterday, please match it to my tuition bill"
+administration-04-4,administration-04,Administration,An old payment was applied to the wrong instalment in the finance records.
+administration-05-1,administration-05,Administration,We paid the same fee twice and need one transfer refunded
+administration-05-2,administration-05,Administration,The university has not returned my security deposit after withdrawal
+administration-05-3,administration-05,Administration,My account shows an extra mess charge and finance asked me for a refund request
+administration-05-4,administration-05,Administration,How can I request the return of an advance that the university confirmed was excessive?
+administration-06-1,administration-06,Administration,Is there an instalment option for this term's tuition?
+administration-06-2,administration-06,Administration,Can we get a payment deadline extension while my education loan is sanctioned?
+administration-06-3,administration-06,Administration,I need to know whether late fee can be waived for a delayed bank disbursement
+administration-06-4,administration-06,Administration,Finance gave me a new due date but the statement still charges a penalty.
+administration-07-1,administration-07,Administration,I need a signed tuition fee receipt for reimbursement
+administration-07-2,administration-07,Administration,Can I get an original stamped fee acknowledgement for my scholarship office?
+administration-07-3,administration-07,Administration,"The online receipt is fine, but my lender wants a paper copy with breakup"
+administration-07-4,administration-07,Administration,Where is the counter for collecting fee receipts from the previous financial year?
+administration-08-1,administration-08,Administration,What evidence should I submit to renew my merit scholarship?
+administration-08-2,administration-08,Administration,My award has been approved but not applied to this term's fee
+administration-08-3,administration-08,Administration,"Scholarship office needs my family's income certificate, which format is accepted?"
+administration-08-4,administration-08,Administration,The concession dropped off after I moved programmes. Who checks continued eligibility?
+administration-09-1,administration-09,Administration,May I submit a provisional marksheet at admission document verification?
+administration-09-2,administration-09,Administration,I still haven't received my migration certificate from my previous board; can verification be deferred?
+administration-09-3,administration-09,Administration,The admission clerk says my original certificate copy is missing from the physical file
+administration-09-4,administration-09,Administration,Can I verify my documents at a different appointment because my train was cancelled?
+administration-10-1,administration-10,Administration,My college ID was stolen and I need a replacement physical card
+administration-10-2,administration-10,Administration,The printed campus identity card photo belongs to another student
+administration-10-3,administration-10,Administration,Where do I collect the first-year ID card for my batch?
+administration-10-4,administration-10,Administration,The student card has cracked down the centre and needs to be reissued.
+administration-11-1,administration-11,Administration,I need a migration certificate to apply to another university
+administration-11-2,administration-11,Administration,The receiving university wants a transfer certificate directly from the registrar
+administration-11-3,administration-11,Administration,Can I request a movement certificate before submitting the withdrawal papers?
+administration-11-4,administration-11,Administration,I have an application deadline next week and still haven't collected my transfer letter.
+administration-12-1,administration-12,Administration,How do I formally withdraw before classes start?
+administration-12-2,administration-12,Administration,What documents must be signed to cancel admission and collect my originals?
+administration-12-3,administration-12,Administration,"I want to surrender my seat before fee cutoffs, where is the office?"
+administration-12-4,administration-12,Administration,The admissions team hasn't issued my withdrawal acknowledgement.
+administration-13-1,administration-13,Administration,My employer needs a provisional degree before the convocation date
+administration-13-2,administration-13,Administration,Who signs the letter confirming I've completed all graduation requirements?
+administration-13-3,administration-13,Administration,Can I collect my original degree before the ceremony next December?
+administration-13-4,administration-13,Administration,I need the date when certificates will be available for graduates who aren't attending.
+administration-14-1,administration-14,Administration,The convocation guest pass lists only one member of my family
+administration-14-2,administration-14,Administration,Are graduating students allowed to collect gowns a day before the ceremony?
+administration-14-3,administration-14,Administration,Please update my convocation RSVP since I can now attend in person
+administration-14-4,administration-14,Administration,Is there an alternate collection location for convocation badges?
+administration-15-1,administration-15,Administration,Who's responsible for sending a signed verification reply to my employer?
+administration-15-2,administration-15,Administration,A background check company emailed the registrar and needs proof that my degree is valid
+administration-15-3,administration-15,Administration,I need the university to attest the photocopies of my certificates
+administration-15-4,administration-15,Administration,My overseas application needs degree verification sent directly from an official email account.
+administration-16-1,administration-16,Administration,I moved and need to update my mailing address with student records
+administration-16-2,administration-16,Administration,Can the registrar change my guardian contact because the old number is disconnected?
+administration-16-3,administration-16,Administration,The admission file has the wrong permanent PIN code
+administration-16-4,administration-16,Administration,Please replace the emergency phone on my enrolment paperwork.
+administration-17-1,administration-17,Administration,I need a fee structure letter for the education loan officer
+administration-17-2,administration-17,Administration,The bank wants proof of the next instalment and a signed amount schedule
+administration-17-3,administration-17,Administration,Can the accounts office confirm where the lending bank should send its payment?
+administration-17-4,administration-17,Administration,Who issues the letter confirming tuition and living costs for a student loan?
+administration-18-1,administration-18,Administration,The campus bus pass I paid for has not been printed
+administration-18-2,administration-18,Administration,How can I switch my transport pickup stop for next month?
+administration-18-3,administration-18,Administration,The morning shuttle route changed and our stop is no longer in the notice
+administration-18-4,administration-18,Administration,The transport office needs to approve my commute pass renewal.
+administration-19-1,administration-19,Administration,What paperwork is required to get travel reimbursement for an approved event?
+administration-19-2,administration-19,Administration,I submitted train tickets to accounts and am still waiting for the claim
+administration-19-3,administration-19,Administration,Can the finance office accept a digital invoice for the intercollege trip?
+administration-19-4,administration-19,Administration,"My faculty approved the competition expenses, but the reimbursement hasn't arrived."
+administration-20-1,administration-20,Administration,Can I obtain a duplicate certificate after losing the original in transit?
+administration-20-2,administration-20,Administration,Our recruiter wants a reprint with a visible seal because my marksheet is damaged
+administration-20-3,administration-20,Administration,What declaration is required for a replacement degree document?
+administration-20-4,administration-20,Administration,"Water ruined my final semester grade card, so I need an officially reissued copy."
+administration-21-1,administration-21,Administration,Where do graduating students get the no dues form signed?
+administration-21-2,administration-21,Administration,Library and residence cleared me but finance still shows an outstanding item on the clearance sheet
+administration-21-3,administration-21,Administration,Can the final checkout be approved without an old library receipt?
+administration-21-4,administration-21,Administration,I need the original signed clearance before the records desk releases my certificate.
+administration-22-1,administration-22,Administration,I want a copy of the campus rules on grievance appeals
+administration-22-2,administration-22,Administration,Can I lodge an official complaint about an administrative decision and get an acknowledgement?
+administration-22-3,administration-22,Administration,The grievance cell never confirmed receipt of my letter
+administration-22-4,administration-22,Administration,How long do I have to appeal a decision after receiving written notice?
+administration-23-1,administration-23,Administration,Do I need family income proof or only a category certificate for this admission quota?
+administration-23-2,administration-23,Administration,Which application form should I use for a sibling fee concession?
+administration-23-3,administration-23,Administration,The admissions desk asked for the current reservation document rather than last year's version
+administration-23-4,administration-23,Administration,My verification officer rejected the residence proof and I need to know accepted alternatives.
+administration-24-1,administration-24,Administration,The office says my course fee is due even though I have an approved waiver
+administration-24-2,administration-24,Administration,An early bird concession was missing from the tuition bill
+administration-24-3,administration-24,Administration,The invoice includes fees for a programme I never joined
+administration-24-4,administration-24,Administration,Could finance review an incorrect term charge after my branch transfer?
+administration-25-1,administration-25,Administration,My father's account was used for payment but our refund needs a different beneficiary
+administration-25-2,administration-25,Administration,The university asked for a cancelled cheque before releasing approved funds
+administration-25-3,administration-25,Administration,How do I update my bank details for financial aid after closing my old account?
+administration-25-4,administration-25,Administration,Finance requests an IFSC proof for a sanctioned refund and I need the correct form.
+administration-26-1,administration-26,Administration,I need a letter showing classroom instruction is in English
+administration-26-2,administration-26,Administration,Where can alumni request a Medium of Instruction certificate?
+administration-26-3,administration-26,Administration,My foreign university wants proof of teaching language on official letterhead
+administration-26-4,administration-26,Administration,Can the registrar email the English instruction certificate to an admissions office?
+administration-27-1,administration-27,Administration,I need a visa appointment letter naming my programme dates
+administration-27-2,administration-27,Administration,The embassy wants a declaration that classes will continue next term
+administration-27-3,administration-27,Administration,Can the records office confirm the dates for my student visa renewal?
+administration-27-4,administration-27,Administration,My application requires a signed course duration statement before my interview.
+administration-28-1,administration-28,Administration,The application office issued two roll numbers and I need one corrected in official records
+administration-28-2,administration-28,Administration,My enrolment number on the admission letter does not match my printed identity card
+administration-28-3,administration-28,Administration,A clerical mistake merged another student's details into my registration file
+administration-28-4,administration-28,Administration,Please check the official register before identity cards are reprinted.
+administration-29-1,administration-29,Administration,Will I be issued original joining paperwork when I report next month?
+administration-29-2,administration-29,Administration,Where can I collect the signed admission confirmation letter?
+administration-29-3,administration-29,Administration,The dates printed on my offer letter need correction before I accept it
+administration-29-4,administration-29,Administration,I have paid the seat deposit but haven't received official admission confirmation.
+administration-30-1,administration-30,Administration,I need a conduct certificate naming the principal for a government form
+administration-30-2,administration-30,Administration,Can I get a character letter after graduating last semester?
+administration-30-3,administration-30,Administration,A public service application asks for a recently issued student conduct document
+administration-30-4,administration-30,Administration,My college conduct certificate has the wrong date of issuance.
+administration-31-1,administration-31,Administration,Is there a charge to mail an original certificate outside India?
+administration-31-2,administration-31,Administration,Can the university dispatch my graduation papers to my parent's address?
+administration-31-3,administration-31,Administration,I cannot attend collection. May a relative sign for the sealed documents?
+administration-31-4,administration-31,Administration,Where do I submit the consent letter for a courier to pick up my certificates?
+administration-32-1,administration-32,Administration,My semester bill lists a new lab charge and I'd like an itemised breakdown
+administration-32-2,administration-32,Administration,Please explain which fees are refundable if I drop optional housing
+administration-32-3,administration-32,Administration,The tuition circular and the printed invoice use different amounts for the same term
+administration-32-4,administration-32,Administration,What is included under institutional charges in the current fee schedule?
+administration-33-1,administration-33,Administration,The student counter is closed when I finish class; can I book another window to collect documents?
+administration-33-2,administration-33,Administration,Registrar's office gave me a conflicting collection date for my letter
+administration-33-3,administration-33,Administration,Can alumni visit the records counter on Saturday or only during weekdays?
+administration-33-4,administration-33,Administration,I need an appointment with someone authorised to stamp a signed form.
+administration-34-1,administration-34,Administration,Which papers do I need to complete term re-enrolment after a year away?
+administration-34-2,administration-34,Administration,I returned from leave and admissions hasn't reactivated my official enrolment
+administration-34-3,administration-34,Administration,The registrar asked for formal readmission although my mentor approved my return
+administration-34-4,administration-34,Administration,I need to know the deadline for the annual university registration declaration.
+administration-35-1,administration-35,Administration,I moved into an off-campus flat and want to update my local guardian in the college files
+administration-35-2,administration-35,Administration,Please remove the old email from my official family contact record
+administration-35-3,administration-35,Administration,The university contact sheet keeps directing postal letters to my previous apartment
+administration-35-4,administration-35,Administration,Which proof is accepted for updating correspondence details?
+administration-36-1,administration-36,Administration,My department awarded a prize but accounts has not disbursed it
+administration-36-2,administration-36,Administration,I won an institute grant and need to file the bank mandate
+administration-36-3,administration-36,Administration,The university competition prize payment is pending even though the memo was issued
+administration-36-4,administration-36,Administration,Can finance confirm when the approved student award will reach my bank?
+administration-37-1,administration-37,Administration,I need a letter allowing me to apply for a summer job without violating student rules
+administration-37-2,administration-37,Administration,Where do I apply for the standard no objection certificate?
+administration-37-3,administration-37,Administration,My external internship requires a signed NOC from the university authorising off-campus work
+administration-37-4,administration-37,Administration,The application asks for an official permission letter from my institution.
+administration-38-1,administration-38,Administration,Can we reserve a campus auditorium for a student society event?
+administration-38-2,administration-38,Administration,Who approves the venue form for a university club workshop?
+administration-38-3,administration-38,Administration,I need a certificate for an invited speaker and permission to host them
+administration-38-4,administration-38,Administration,Please tell me which office stamps the cultural event proposal.
+administration-39-1,administration-39,Administration,My account is charged for a hold on a library book I already returned and the Librarian signed off
+administration-39-2,administration-39,Administration,The department waived an equipment fine yet finance won't release my clearance
+administration-39-3,administration-39,Administration,Can the fees office remove the penalty recorded under the wrong student ID?
+administration-39-4,administration-39,Administration,I received a written fine reversal but the bursar ledger still has the amount.
+administration-40-1,administration-40,Administration,Do sponsored students need to pay upfront before the sponsor remits tuition?
+administration-40-2,administration-40,Administration,The organisation sponsoring my degree needs invoices addressed to them
+administration-40-3,administration-40,Administration,My grant provider sent funds under a student reference the university does not recognise
+administration-40-4,administration-40,Administration,An external sponsor wants confirmation of the amount applied on my behalf.
+administration-41-1,administration-41,Administration,My original documents are still with admissions after compulsory verification
+administration-41-2,administration-41,Administration,Can I borrow my original board certificate for a government interview and return it later?
+administration-41-3,administration-41,Administration,The records counter has lost the signed acknowledgement for the originals I deposited
+administration-41-4,administration-41,Administration,When will the university release my school certificates after admission?
+administration-42-1,administration-42,Administration,Can I amend the photograph in my convocation programme listing?
+administration-42-2,administration-42,Administration,The official graduation list omitted my middle name and needs updating
+administration-42-3,administration-42,Administration,My programme name is wrong in the published ceremony record
+administration-42-4,administration-42,Administration,Where can students verify how their names will be printed in the convocation booklet?
+administration-43-1,administration-43,Administration,My student status letter says part-time but the programme is full-time
+administration-43-2,administration-43,Administration,The scholarship agency refused my certificate because no end date is given
+administration-43-3,administration-43,Administration,I need an enrollment attestation that confirms current year of study
+administration-43-4,administration-43,Administration,My student verification document still gives the start date of my old programme.
+administration-44-1,administration-44,Administration,Can the campus issue a ticket refund for a cancelled shuttle trip?
+administration-44-2,administration-44,Administration,I was billed for the transport service after handing back the pass
+administration-44-3,administration-44,Administration,Where can I get confirmation that my bus fee has been reversed?
+administration-44-4,administration-44,Administration,My transport refund request is still listed as awaiting the accounts officer.
+administration-45-1,administration-45,Administration,Do I have to get a new affidavit verified after the admissions office changed its form?
+administration-45-2,administration-45,Administration,I mailed the signed anti-ragging declaration. Can someone check if it reached my file?
+administration-45-3,administration-45,Administration,"My undertaking was rejected for missing a witness signature, what should I bring?"
+administration-45-4,administration-45,Administration,Please confirm the format for the guardian consent form before orientation.
+administration-46-1,administration-46,Administration,The college used my earlier rank in the printed merit list
+administration-46-2,administration-46,Administration,How do I contest an admission decision before the second round?
+administration-46-3,administration-46,Administration,The published seat allotment uses the wrong reservation group
+administration-46-4,administration-46,Administration,The verification sheet excludes my submitted entrance exam rank.
+administration-47-1,administration-47,Administration,Can I get a form showing the college tax identification number for reimbursement?
+administration-47-2,administration-47,Administration,Accounts issued a fee invoice without the sponsor address and needs a revision
+administration-47-3,administration-47,Administration,My loan agent needs an official stamped fee certificate and the bank details on one page
+administration-47-4,administration-47,Administration,The signed receipt uses the wrong financial year.
+administration-48-1,administration-48,Administration,Where do I renew my alumni membership and former student access pass?
+administration-48-2,administration-48,Administration,Can the main office confirm if alumni need a reference number for records requests?
+administration-48-3,administration-48,Administration,I have a different address now and need my old student file matched to my alumni account
+administration-48-4,administration-48,Administration,How does a graduate authorise someone to request university documents on their behalf?
+administration-49-1,administration-49,Administration,The university needs to return my caution money since I turned in all property
+administration-49-2,administration-49,Administration,Can finance issue a status letter for my residence deposit?
+administration-49-3,administration-49,Administration,The original security deposit was never posted to my exit statement
+administration-49-4,administration-49,Administration,Can students graduating in May claim the refundable deposit before leaving campus?
+administration-50-1,administration-50,Administration,Is there a procedure for correcting a date on the student insurance enrollment form?
+administration-50-2,administration-50,Administration,My campus insurance certificate does not list me as covered although the premium was paid
+administration-50-3,administration-50,Administration,Please issue proof of enrollment in the university health plan for an outside clinic
+administration-50-4,administration-50,Administration,Our student welfare office needs a signed application to add an eligible dependent.
