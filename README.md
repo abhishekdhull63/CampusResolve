@@ -2,6 +2,8 @@
 
 CampusResolve recommends a department for a student's campus support request. It covers Academics, Hostel, Technical Support and Administration, with **Manual Review** for uncertain requests. It runs locally on a CPU without API keys.
 
+The laptop workspace uses a collapsible sidebar. Switching views keeps the current request, result and dataset filters in the browser session.
+
 - **Classifier** scores a new request, explains its routing outcome and shows up to five weighted model features.
 - **Model Lab** compares two classifiers and shows confusion matrices, per-class metrics, review coverage and real mistakes from evaluation.
 - **Dataset Explorer** lets you inspect the synthetic tickets, scenario families and split distributions.
