@@ -50,7 +50,7 @@ def audit(tickets, development, challenge, splits):
     if splits.groupby("family").split.nunique().max() != 1:
         raise ValueError("Scenario family crosses splits.")
     hints = re.compile(r"\b(academics|technical support|administration|hostel)\b", re.I)
-    direct = r"\b(category|department|label|route to|send to)\s*[:=–-]?\s*(academics|technical support|administration|hostel)\b"
+    direct = r"\b(?:category|department|label|route to|send to)\s*[:=–-]?\s*(?:academics|technical support|administration|hostel)\b"
     if combined.text.str.contains(direct, case=False, regex=True).any():
         raise ValueError("Explicit department routing label in request text.")
     matrix = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5)).fit_transform(normalized)

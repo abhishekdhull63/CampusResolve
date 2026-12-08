@@ -1,0 +1,14 @@
+{
+  "academics-21-4": {
+    "reason": "The strongest features include “room” and “block”. The model picked up on location words and missed that the student was asking where a taught workshop meets.",
+    "improvement": "Add more faculty timetable and venue questions, especially ones framed around room and building names."
+  },
+  "technical-29-3": {
+    "reason": "The model gave weight to “the warden” and “leave”. Those describe the original request, while the current issue is a server error.",
+    "improvement": "Collect paired cases in which an approved residence request is followed by a software failure."
+  },
+  "administration-20-4": {
+    "reason": "The text mentions a final semester grade. The model leaned on “grade”, “final” and “semester” and underweighted the request for a reissued official document.",
+    "improvement": "Collect document replacement requests that mention grades without asking for a change to the result."
+  }
+}

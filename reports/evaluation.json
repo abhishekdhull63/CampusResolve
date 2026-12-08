@@ -1,0 +1,314 @@
+{
+  "selected_model": "logistic_regression",
+  "models": {
+    "naive_bayes": {
+      "name": "Multinomial Naive Bayes",
+      "validation": {
+        "accuracy": 0.78125,
+        "macro_f1": 0.7827723235156614,
+        "confusion_matrix": [
+          [
+            25,
+            3,
+            3,
+            1
+          ],
+          [
+            5,
+            26,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            25,
+            2
+          ],
+          [
+            5,
+            1,
+            2,
+            24
+          ]
+        ],
+        "per_class": {
+          "Academics": {
+            "precision": 0.6756756756756757,
+            "recall": 0.78125,
+            "f1-score": 0.7246376811594203,
+            "support": 32.0
+          },
+          "Administration": {
+            "precision": 0.7878787878787878,
+            "recall": 0.8125,
+            "f1-score": 0.8,
+            "support": 32.0
+          },
+          "Hostel": {
+            "precision": 0.8333333333333334,
+            "recall": 0.78125,
+            "f1-score": 0.8064516129032258,
+            "support": 32.0
+          },
+          "Technical Support": {
+            "precision": 0.8571428571428571,
+            "recall": 0.75,
+            "f1-score": 0.8,
+            "support": 32.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.88125,
+        "macro_f1": 0.8815745455043152,
+        "confusion_matrix": [
+          [
+            34,
+            1,
+            5,
+            0
+          ],
+          [
+            3,
+            35,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            36,
+            2
+          ],
+          [
+            1,
+            2,
+            1,
+            36
+          ]
+        ],
+        "per_class": {
+          "Academics": {
+            "precision": 0.85,
+            "recall": 0.85,
+            "f1-score": 0.85,
+            "support": 40.0
+          },
+          "Administration": {
+            "precision": 0.9210526315789473,
+            "recall": 0.875,
+            "f1-score": 0.8974358974358975,
+            "support": 40.0
+          },
+          "Hostel": {
+            "precision": 0.8372093023255814,
+            "recall": 0.9,
+            "f1-score": 0.8674698795180723,
+            "support": 40.0
+          },
+          "Technical Support": {
+            "precision": 0.9230769230769231,
+            "recall": 0.9,
+            "f1-score": 0.9113924050632911,
+            "support": 40.0
+          }
+        }
+      }
+    },
+    "logistic_regression": {
+      "name": "Logistic Regression",
+      "validation": {
+        "accuracy": 0.7890625,
+        "macro_f1": 0.7916666666666667,
+        "confusion_matrix": [
+          [
+            25,
+            3,
+            4,
+            0
+          ],
+          [
+            6,
+            24,
+            0,
+            2
+          ],
+          [
+            1,
+            3,
+            27,
+            1
+          ],
+          [
+            6,
+            1,
+            0,
+            25
+          ]
+        ],
+        "per_class": {
+          "Academics": {
+            "precision": 0.6578947368421053,
+            "recall": 0.78125,
+            "f1-score": 0.7142857142857143,
+            "support": 32.0
+          },
+          "Administration": {
+            "precision": 0.7741935483870968,
+            "recall": 0.75,
+            "f1-score": 0.7619047619047619,
+            "support": 32.0
+          },
+          "Hostel": {
+            "precision": 0.8709677419354839,
+            "recall": 0.84375,
+            "f1-score": 0.8571428571428571,
+            "support": 32.0
+          },
+          "Technical Support": {
+            "precision": 0.8928571428571429,
+            "recall": 0.78125,
+            "f1-score": 0.8333333333333334,
+            "support": 32.0
+          }
+        }
+      },
+      "test": {
+        "accuracy": 0.8625,
+        "macro_f1": 0.8634639657531223,
+        "confusion_matrix": [
+          [
+            34,
+            1,
+            5,
+            0
+          ],
+          [
+            5,
+            33,
+            1,
+            1
+          ],
+          [
+            2,
+            0,
+            36,
+            2
+          ],
+          [
+            2,
+            1,
+            2,
+            35
+          ]
+        ],
+        "per_class": {
+          "Academics": {
+            "precision": 0.7906976744186046,
+            "recall": 0.85,
+            "f1-score": 0.8192771084337349,
+            "support": 40.0
+          },
+          "Administration": {
+            "precision": 0.9428571428571428,
+            "recall": 0.825,
+            "f1-score": 0.88,
+            "support": 40.0
+          },
+          "Hostel": {
+            "precision": 0.8181818181818182,
+            "recall": 0.9,
+            "f1-score": 0.8571428571428571,
+            "support": 40.0
+          },
+          "Technical Support": {
+            "precision": 0.9210526315789473,
+            "recall": 0.875,
+            "f1-score": 0.8974358974358975,
+            "support": 40.0
+          }
+        }
+      }
+    }
+  },
+  "classes": [
+    "Academics",
+    "Administration",
+    "Hostel",
+    "Technical Support"
+  ],
+  "policy": {
+    "confidence": 0.4,
+    "margin": 0.2,
+    "coverage": 0.4
+  },
+  "policy_selection": {
+    "utility": 0.6848958333333333,
+    "validation_correct_automatic": 60,
+    "validation_wrong_automatic": 2,
+    "development_sent_to_review": 22,
+    "development_total": 24,
+    "grid_size": 200
+  },
+  "seed": 42,
+  "scikit_learn": "1.9.1",
+  "split_counts": {
+    "train": 512,
+    "test": 160,
+    "validation": 128
+  },
+  "input_hashes": {
+    "tickets": "185987f653717da8c7291af44f48fff376f243652f3e1bbd38b804ba2e6848bb",
+    "splits": "f5bae901f1af3984f74cbf28e5a6ba4b8794031b9f93430d66579918a2b2dad1",
+    "development": "059820bb150e9899b26cc5f2fde04e144c12dfe95ed484fddaa7ae768d94ed68",
+    "challenge": "de5b269bc8b1527324df05ba9e55f6fdfb497002d8cc1ec0fd65a83fbd71e2c6"
+  },
+  "routing": {
+    "test": {
+      "total": 160,
+      "automatic": 83,
+      "correct_automatic": 80,
+      "automatic_coverage": 0.51875,
+      "automatic_accuracy": 0.963855421686747,
+      "review_expected": 0,
+      "review_detected": 0
+    },
+    "challenge": {
+      "total": 44,
+      "automatic": 15,
+      "correct_automatic": 9,
+      "automatic_coverage": 0.3409090909090909,
+      "automatic_accuracy": 0.6,
+      "review_expected": 24,
+      "review_detected": 19
+    },
+    "challenge_ambiguous": {
+      "total": 12,
+      "automatic": 3,
+      "correct_automatic": 0,
+      "automatic_coverage": 0.25,
+      "automatic_accuracy": 0.0,
+      "review_expected": 12,
+      "review_detected": 9
+    },
+    "challenge_clear": {
+      "total": 20,
+      "automatic": 10,
+      "correct_automatic": 9,
+      "automatic_coverage": 0.5,
+      "automatic_accuracy": 0.9,
+      "review_expected": 0,
+      "review_detected": 0
+    },
+    "challenge_irrelevant": {
+      "total": 12,
+      "automatic": 2,
+      "correct_automatic": 0,
+      "automatic_coverage": 0.16666666666666666,
+      "automatic_accuracy": 0.0,
+      "review_expected": 12,
+      "review_detected": 10
+    }
+  }
+}
