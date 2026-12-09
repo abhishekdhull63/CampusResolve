@@ -56,7 +56,18 @@ The 800 tickets, 24 development requests and 44 challenge requests are AI-assist
 
 ## Deployment
 
-The local app above is the working demo. For a future Community Cloud deployment, choose your GitHub repository, `main`, and `streamlit_app.py` as the entry point. Set Python 3.13 in Advanced settings. The checked-in dependencies and artifacts support startup without a training step. Configure access for the intended reviewers and verify the demo on the hosted URL. [Official Streamlit deployment instructions](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy)
+The [public reviewer demo](https://campusresolve-gdgc.vercel.app/) runs entirely on Vercel. The HTML, CSS, JavaScript and evaluation exports are served as static files. The `/api/predict` Python function uses the same fitted pipeline and review rule as the local Streamlit app. Model Lab shows aggregate results from the external benchmark. The individual external complaint records are excluded from the deployment bundle.
+
+To preview or redeploy with Python 3.13 and an authenticated Vercel CLI:
+
+```bash
+python prepare_vercel.py --serve 8502  # local preview
+# In a separate terminal or after stopping the preview
+python prepare_vercel.py
+vercel deploy --cwd .vercel-demo --project campusresolve-gdgc --prod
+```
+
+The staging script copies the selected model, its policy and the files used by the public demo into `.vercel-demo`. No model training is needed to deploy. [Vercel Python runtime](https://vercel.com/docs/functions/runtimes/python)
 
 ## Acknowledgements
 

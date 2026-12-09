@@ -1,5 +1,7 @@
 # Three-minute live demo
 
+Open the [public Vercel demo](https://campusresolve-gdgc.vercel.app/) or start the local Streamlit app from the README.
+
 1. **Problem (20 seconds).** Explain that a campus ticket can mention several departments. The system recommends a destination based on the request and asks for human review when the model signals are weak.
 2. **Unseen request (35 seconds).** Paste “The campus Wi-Fi keeps disconnecting and the network login page will not load on my laptop.” Click **Classify request**. In this build it recommends Technical Support at 73.8% model confidence. The feature table shows which matching words pushed it ahead of the runner-up. This demo sentence is outside the fitting, validation, test and challenge sets.
 3. **Manual Review (30 seconds).** Clear the result, select **Ambiguous request**, then classify. “My hostel gateway request is stuck.” could refer to several workflows. The top scores are too close, so the app requests review. This sample is a known challenge item, with no role in threshold selection.

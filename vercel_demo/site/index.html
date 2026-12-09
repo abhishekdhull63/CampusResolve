@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CampusResolve routes student support requests and shows when a person should review them.">
+  <meta name="theme-color" content="#1d1c1b">
+  <title>CampusResolve | Student support routing</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#workspace">Skip to main content</a>
+  <div class="shell" id="shell">
+    <aside class="rail" id="sidebar" aria-label="Sidebar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CR</span>
+        <a href="#classifier">CampusResolve</a>
+        <button id="hide-sidebar" class="compact" type="button" aria-label="Collapse sidebar">«</button>
+      </div>
+      <nav aria-label="Support workspace">
+        <p>Support workspace</p>
+        <a href="#classifier" data-view="classifier" aria-current="page"><span aria-hidden="true">↗</span>Classifier</a>
+        <a href="#model-lab" data-view="model-lab"><span aria-hidden="true">▥</span>Model Lab</a>
+        <a href="#dataset" data-view="dataset"><span aria-hidden="true">▤</span>Dataset Explorer</a>
+      </nav>
+      <div class="rail-footer"><strong><span class="dot" aria-hidden="true"></span>Student support demo</strong><small id="model-name">CampusResolve</small></div>
+    </aside>
+    <main id="workspace">
+      <header class="breadcrumb">
+        <button id="show-sidebar" class="compact" type="button" aria-label="Expand sidebar" hidden>»</button>
+        <span>Support</span><span aria-hidden="true">›</span><strong id="location-label">Classifier</strong>
+      </header>
+      <noscript><p class="panel">Enable JavaScript to use this demo.</p></noscript>
+      <section id="classifier-view" aria-labelledby="classifier-title">
+        <div class="page-heading">
+          <h1 id="classifier-title">Route a student request</h1>
+          <p>Describe the issue to find the right campus department or flag it for manual review.</p>
+        </div>
+        <div class="classifier-grid">
+          <form id="ticket-form" class="panel composer">
+            <h2>Student request</h2>
+            <label for="ticket">What happened?</label>
+            <textarea id="ticket" rows="6" maxlength="3000" placeholder="Describe the issue and what you need help with…" aria-describedby="demo-note"></textarea>
+            <div class="actions">
+              <button type="submit" class="primary" id="classify-button"><span aria-hidden="true">↗</span> Classify request</button>
+              <button type="button" id="clear">Clear</button>
+            </div>
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+            <div class="samples">
+              <label for="sample">Try a sample</label>
+              <select id="sample"><option value="">Choose a request</option></select>
+            </div>
+            <p class="muted demo-note" id="demo-note">Use a fictional complaint and leave out names or student IDs.</p>
+          </form>
+          <article class="panel result" aria-labelledby="result-title">
+            <h2 id="result-title">Routing result</h2>
+            <div id="result" aria-live="polite">
+              <div class="empty"><span aria-hidden="true">↗</span><strong>No request classified</strong><p>Classify a request to see where it should go and why.</p></div>
+              <p class="queue-label">Possible departments</p>
+              <ul class="tags" aria-label="Possible departments"><li>Academics</li><li>Administration</li><li>Hostel</li><li>Technical Support</li></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="model-lab-view" aria-labelledby="lab-title" hidden>
+        <div class="page-heading">
+          <h1 id="lab-title">Model Lab</h1>
+          <p>Compare both trained models, see how Manual Review performs, and inspect genuine mistakes.</p>
+        </div>
+        <div id="lab-content" aria-live="polite"><p class="muted">Loading evaluation results…</p></div>
+      </section>
+      <section id="dataset-view" aria-labelledby="dataset-title" hidden>
+        <div class="page-heading">
+          <h1 id="dataset-title">Dataset Explorer</h1>
+          <p>Browse AI-assisted synthetic complaints inspired by Indian campus workflows.</p>
+        </div>
+        <div id="dataset-content" aria-live="polite"><p class="muted">Loading dataset…</p></div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
