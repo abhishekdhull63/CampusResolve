@@ -1,74 +1,111 @@
 # CampusResolve
 
-CampusResolve recommends a department for a student's campus support request. It covers Academics, Hostel, Technical Support and Administration, with **Manual Review** for uncertain requests. It runs locally on a CPU without API keys.
+CampusResolve classifies student support requests into **Academics**, **Administration**, **Hostel**, or **Technical Support**. It recommends **Manual Review** when the model has too little evidence to route a request automatically. Built for the GDG on Campus, VIT Bhopal University AI/ML task round.
 
-The laptop workspace uses a collapsible sidebar. Switching views keeps the current request, result and dataset filters in the browser session.
+**[Open the live Vercel demo](https://campusresolve-gdgc.vercel.app/)** · [Model Lab](https://campusresolve-gdgc.vercel.app/#model-lab) · [Dataset Explorer](https://campusresolve-gdgc.vercel.app/#dataset)
 
-- **Classifier** scores a new request, explains its routing outcome and shows up to five weighted model features.
-- **Model Lab** compares two classifiers and shows confusion matrices, per-class metrics, review coverage and real mistakes from evaluation.
-- **Dataset Explorer** lets you inspect the synthetic tickets, scenario families and split distributions.
+## Try the demo
+
+| Try this | What to look for |
+| --- | --- |
+| “The campus Wi-Fi keeps disconnecting and the network login page will not load on my laptop.” | **Technical Support**. The result includes all four department scores and the words or phrases that helped put this department first. |
+| “My hostel gateway request is stuck.” | **Manual Review**. The app shows which confidence checks failed and the model’s top department. |
+| Open **Model Lab** or **Dataset Explorer** from the sidebar. | Compare the two trained models and inspect real prediction errors, or browse the 800 synthetic tickets by department and split. |
+
+Use a fictional request in the public demo. The [demo script](docs/DEMO_SCRIPT.md) covers these flows and the evaluation.
 
 ## Run locally
 
-Tested on an Apple Silicon Mac with Python 3.13.7. Use Python 3.13 and install the pinned environment from the repository root.
+Use **Python 3.13**. The repository includes the fitted models and evaluation files, so the app runs as soon as the pinned dependencies are installed.
 
 ```bash
+git clone https://github.com/abhishekdhull63/CampusResolve.git
+cd CampusResolve
 python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-python generate_dataset.py --check
-python train.py
-python -m pytest -q
 python -m streamlit run streamlit_app.py --server.address 127.0.0.1
 ```
 
-Open [the local app](http://127.0.0.1:8501) and follow the [demo script](docs/DEMO_SCRIPT.md). Both fitted pipelines, the frozen CSVs and evaluation files are already included. `python generate_dataset.py` rebuilds the CSVs from the source records if needed. `python train.py` rebuilds both fitted pipelines and evaluation outputs. Load Joblib files only from a trusted checkout or rebuild them locally.
+Open [localhost:8501](http://127.0.0.1:8501). Inference runs on the CPU and requires no API key.
 
-The tests compare regenerated predictions and metrics with the shipped artifacts. Joblib files may differ in serialized bytes across training processes even when the fitted values and predictions are identical.
-
-## How it works
+## How requests are routed
 
 ```mermaid
 flowchart LR
-    A[Authored scenario families] --> B[Frozen stratified splits]
-    B -->|512 fitting tickets| C[Word unigram and bigram TF-IDF]
-    C --> D[Naive Bayes and Logistic Regression]
-    D --> E[Select on 128 validation tickets]
-    E --> F[Use validation and 24 development requests to select review thresholds]
-    F --> G[Evaluate on held-out test and challenge]
-    F --> H[Streamlit scores new requests and applies review policy]
+    A[Student request] --> B[Word unigram and bigram TF-IDF]
+    B --> C[Fitted Logistic Regression]
+    C --> D{Meets all routing checks?}
+    D -->|Yes| E[Recommend a department]
+    D -->|No| F[Flag for Manual Review]
 ```
 
-The model lowercases text and collapses whitespace. TF-IDF uses word unigrams and bigrams without a stop-word list. Each pipeline builds its own training-only vocabulary and retains features seen in at least two fitting requests. For a prediction, CampusResolve ranks the four departments by model probability. It auto-routes only when the top score is at least 0.40, the lead over second place is at least 0.20, at least 40% of distinct terms occur in the fitted vocabulary, and there are at least three distinct terms.
+The classifier lowercases text and collapses whitespace. TF-IDF weights words and adjacent word pairs using a vocabulary learned from the fitting split. The app uses Logistic Regression because it had the higher validation macro F1. It routes automatically only when **all four checks pass**:
 
-## Measured results
+| Check | Minimum |
+| --- | ---: |
+| Distinct terms | 3 |
+| Top department score | 40% |
+| Lead over the second department | 20 percentage points |
+| Distinct terms in the fitted vocabulary | 40% |
 
-Both models were evaluated on the same 160 held-out synthetic tickets. The 80% train-side pool was split into 512 fitting and 128 validation requests, with entire families kept together.
+The classifier shows up to five active features that pushed the top department ahead of the runner-up. The scores are uncalibrated. Manual Review is a recommendation for a person to look at the request.
 
-| Model | Validation macro F1 | Test accuracy | Test macro F1 |
+## Data and evaluation
+
+The main dataset contains **800 AI-assisted synthetic tickets**, 200 per department. The seed-42 split kept variants from the same scenario together: 512 fitting, 128 validation, and 160 held-out test requests. A separate 24-request development set helped select the review thresholds. The original challenge has 44 cases. The independently generated external synthetic benchmark contains 50 new complaints, including 40 with departmental labels. [Dataset methodology](docs/DATASET.md)
+
+The classification scores below use each model’s top department before applying the review policy. External scores use the 40 departmental complaints.
+
+| Model | Validation macro F1 | Held-out accuracy | Held-out macro F1 | External accuracy | External macro F1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Multinomial Naive Bayes | 0.7828 | 88.125% | 0.8816 | 85.0% | 0.8474 |
+| Logistic Regression **(used in the app)** | 0.7917 | 86.250% | 0.8635 | 87.5% | 0.8710 |
+
+Naive Bayes scored higher on the original held-out test. Logistic Regression scored higher on validation and remains the model used in the demo.
+
+| Routing evaluation | Automatic coverage | Correct automatic routes | Expected reviews caught |
 | --- | ---: | ---: | ---: |
-| Multinomial Naive Bayes | 0.783 | 88.1% | 0.882 |
-| Logistic Regression (selected) | 0.792 | 86.2% | 0.863 |
+| Original held-out test | 83/160 (51.9%) | 80/83 (96.4%) | — |
+| Original challenge | 15/44 (34.1%) | 9/15 (60.0%) | 19/24 |
+| External synthetic benchmark | 26/50 (52.0%) | 25/26 (96.2%) | 9/10 |
 
-The app serves Logistic Regression because its validation macro F1 was higher. Naive Bayes leads on this test split. The policy on the 160-ticket test routed 83 automatically (51.9%), with 80 correct (96.4% of automatic routes). On the 44-case challenge, it caught 19 of the 24 intended review cases (9/12 ambiguous and 10/12 irrelevant). It routed 15 challenge requests automatically and 9 of those routes were correct (60.0%).
+On the external benchmark, Manual Review reached **37.5% precision**, **90.0% recall**, and **0.5294 F1**. It caught all five raw Logistic Regression department errors and also deferred ten correctly classified departmental complaints. All measured results are synthetic. Performance on actual university traffic remains unmeasured, and vague, mixed-topic, or off-topic requests can still be misrouted. [Original evaluation and error analysis](reports/EVALUATION.md) · [External benchmark and all errors](reports/external_synthetic/REPORT.md)
 
-The 800 tickets, 24 development requests and 44 challenge requests are AI-assisted synthetic data inspired by Indian campus workflows. Results describe these sets only. Scores are uncalibrated and the model can confidently misroute vague, mixed-topic or off-topic text. [Dataset methodology](docs/DATASET.md) · [Evaluation and error analysis](reports/EVALUATION.md) · [Submission checklist](docs/GDGC_CHECKLIST.md) · [Interview guide](docs/INTERVIEW_GUIDE.md)
+## Reproduce and test
+
+After installing the dependencies with the local setup above:
+
+```bash
+python generate_dataset.py --check    # Verify the checked-in dataset and splits
+python train.py                       # Rebuild the models and original evaluation
+python -m pytest -q
+```
+
+`python generate_dataset.py` rebuilds the original CSVs from the authored source records. The test suite compares regenerated predictions and metrics with the shipped artifacts. Serialized Joblib bytes can differ across training runs even when the fitted values and predictions match.
+
+To rerun the external benchmark, use `python evaluate_external.py` with the shipped artifacts from a clean checkout. The evaluator checks the frozen baseline hashes before scoring. [Benchmark manifest](data/external_synthetic/freeze.json)
 
 ## Deployment
 
-The [public reviewer demo](https://campusresolve-gdgc.vercel.app/) runs entirely on Vercel. The HTML, CSS, JavaScript and evaluation exports are served as static files. The `/api/predict` Python function uses the same fitted pipeline and review rule as the local Streamlit app. Model Lab shows aggregate results from the external benchmark. The individual external complaint records are excluded from the deployment bundle.
+The public demo runs entirely on Vercel. Its static frontend calls `/api/predict`, a Python function that uses the same fitted pipeline and review rule as the local Streamlit app. Model Lab shows external benchmark aggregates. Individual external complaints are excluded from the deployment bundle.
 
-To preview or redeploy with Python 3.13 and an authenticated Vercel CLI:
+Use Python 3.13 to stage the app and an authenticated Vercel CLI to deploy it. Use `python prepare_vercel.py --serve 8502` to preview the same frontend locally.
 
 ```bash
-python prepare_vercel.py --serve 8502  # local preview
-# In a separate terminal or after stopping the preview
 python prepare_vercel.py
 vercel deploy --cwd .vercel-demo --project campusresolve-gdgc --prod
 ```
 
-The staging script copies the selected model, its policy and the files used by the public demo into `.vercel-demo`. No model training is needed to deploy. [Vercel Python runtime](https://vercel.com/docs/functions/runtimes/python)
+The staging script copies the selected fitted model, its policy, and the public assets into `.vercel-demo`. Deployment needs no training step. [Vercel Python runtime](https://vercel.com/docs/functions/runtimes/python)
 
-## Acknowledgements
+## Project guide
 
-Built for the GDG on Campus, VIT Bhopal University AI/ML task round. OpenAI Codex assisted with design, implementation, synthetic data drafting, tests and documentation. The local runtime uses Python, pandas, NumPy, scikit-learn, Joblib, Streamlit and Plotly. Tests use Pytest and Streamlit's test harness. The implementation follows scikit-learn's guidance on fitting transformations and representing text. [Common pitfalls](https://scikit-learn.org/stable/common_pitfalls.html) · [Text feature extraction](https://scikit-learn.org/stable/modules/feature_extraction.html#text-feature-extraction)
+| What you need | Where to look |
+| --- | --- |
+| Routing logic and model fitting | [classifier.py](classifier.py) · [train.py](train.py) |
+| Local app and hosted demo | [streamlit_app.py](streamlit_app.py) · [vercel_demo/](vercel_demo/) |
+| Submission requirements and walkthrough | [GDGC checklist](docs/GDGC_CHECKLIST.md) · [Demo script](docs/DEMO_SCRIPT.md) |
+| Interview preparation | [Interview guide](docs/INTERVIEW_GUIDE.md) |
+
+OpenAI Codex assisted with design, implementation, synthetic data drafting, tests, and documentation. The project uses Python, pandas, NumPy, scikit-learn, Joblib, Streamlit, Plotly, and Pytest.
