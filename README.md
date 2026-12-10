@@ -108,4 +108,6 @@ The staging script copies the selected fitted model, its policy, and the public 
 | Submission requirements and walkthrough | [GDGC checklist](docs/GDGC_CHECKLIST.md) · [Demo script](docs/DEMO_SCRIPT.md) |
 | Interview preparation | [Interview guide](docs/INTERVIEW_GUIDE.md) |
 
+## Acknowledgements
+
 OpenAI Codex assisted with design, implementation, synthetic data drafting, tests, and documentation. The project uses Python, pandas, NumPy, scikit-learn, Joblib, Streamlit, Plotly, and Pytest.
